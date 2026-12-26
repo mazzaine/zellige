@@ -1,11 +1,12 @@
-# TES VIDÉOS YOUTUBE : change le titre et le lien entre guillemets.
+# TES VIDÉOS YOUTUBE
+# Remplace À REMPLACER par le lien de ta vidéo, et change le titre.
 # Pour ajouter une vidéo, copie deux lignes et colle-les en dessous.
 
-- titre: "Vidéo d'exemple 1 : Big Buck Bunny, un court métrage animé libre"
-  lien: "https://www.youtube.com/watch?v=aqz-KE-bpKQ"
+- titre: "Vidéo 1"
+  lien: "À REMPLACER"
 
-- titre: "Vidéo d'exemple 2 : Sintel, un court métrage fantastique libre"
-  lien: "https://www.youtube.com/watch?v=eRsGyueVLvQ"
+- titre: "Vidéo 2"
+  lien: "À REMPLACER"
 
-- titre: "Vidéo d'exemple 3 : Tears of Steel, un court métrage de science-fiction libre"
-  lien: "https://www.youtube.com/watch?v=R6MlUcmOul8"
+- titre: "Vidéo 3"
+  lien: "À REMPLACER"

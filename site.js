@@ -23,10 +23,7 @@ document.querySelectorAll(".lecteur").forEach(function(a){
   });
 });
 
-/* Liens d'affiliation pas encore remplis, partage */
-document.addEventListener("click", function(e){
-  if (e.target.closest("[data-a-remplacer]")){ e.preventDefault(); bulle("Remplace TON_LIEN_AFFILIATION dans _data/bons-plans.yml"); }
-});
+/* Partage */
 if ($("copier")) $("copier").onclick = function(){
   var ok = function(){ bulle("Lien copié"); }, non = function(){ bulle("Copie le lien dans la barre d'adresse"); };
   navigator.clipboard ? navigator.clipboard.writeText(location.href).then(ok,non) : non();

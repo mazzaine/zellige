@@ -1,0 +1,59 @@
+---
+title: "Publier un article"
+permalink: /publier/
+pleine: true
+sitemap: false
+description: "Page de la rédaction pour préparer un nouvel article."
+---
+<div class="large"><div class="publier" id="contenu">
+<h1 class="titre">Publier un article</h1>
+<p>Remplis les cases, puis clique sur le bouton. Seul le propriétaire du journal peut publier : GitHub demande son compte.</p>
+<form class="contact" id="fp">
+<label>Titre<input id="p-titre" required maxlength="90"></label>
+<label>Rubrique<select id="p-rub">{% for r in site.data.rubriques %}<option>{{ r.nom }}</option>{% endfor %}</select></label>
+<label>Résumé en une ou deux phrases<textarea id="p-resume" rows="3" required maxlength="220"></textarea></label>
+<label>Image<select id="p-image">{% for f in site.static_files %}{% if f.path contains '/images/' and f.extname != '.svg' %}<option value="{{ f.path | remove_first: '/' }}">{{ f.basename }}</option>{% endif %}{% endfor %}</select>
+<small>Pour utiliser ta photo, <a href="https://github.com/{{ site.depot }}/upload/main/images" target="_blank" rel="noopener">ajoute-la d'abord ici</a>, attends deux minutes, puis recharge cette page.</small></label>
+<img id="p-vue" alt="Aperçu de l'image choisie">
+<label>Texte de l'article<textarea id="p-texte" rows="16" required></textarea><small>Laisse une ligne vide entre deux paragraphes.</small></label>
+<button type="button" class="bouton deuxieme" id="p-sous">Ajouter un sous-titre</button>
+<button class="bouton">Préparer mon article</button>
+</form>
+<div class="resultat" id="p-fin" tabindex="-1" hidden>
+<h2 class="titre">Ton article est prêt</h2>
+<ol><li>Clique sur « Copier et ouvrir GitHub ».</li><li>Clique dans la grande zone vide, puis appuie sur Ctrl + V.</li><li>Clique sur le bouton vert « Commit changes », puis encore une fois pour confirmer.</li><li>Attends deux minutes : l'article est en premier sur le site.</li></ol>
+<button type="button" class="bouton" id="p-go">Copier et ouvrir GitHub</button>
+<label>Texte à partager sur WhatsApp et Facebook<textarea id="p-partage" rows="6" readonly></textarea></label>
+<button type="button" class="bouton deuxieme" id="p-copie">Copier le texte de partage</button>
+</div>
+</div></div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},ids=["p-titre","p-rub","p-resume","p-image","p-texte"],nom="",contenu="";
+var racine={{ "/" | relative_url | jsonify }},site={{ "/article/" | absolute_url | jsonify }},depot={{ site.depot | jsonify }};
+try{var d=JSON.parse(localStorage.getItem("brouillon")||"{}");ids.forEach(function(i){if(d[i])$(i).value=d[i]})}catch(e){}
+function vue(){$("p-vue").src=racine+$("p-image").value}
+function garder(){vue();$("p-fin").hidden=true;try{var o={};ids.forEach(function(i){o[i]=$(i).value});localStorage.setItem("brouillon",JSON.stringify(o))}catch(e){}}
+$("fp").addEventListener("input",garder);vue();
+$("p-sous").onclick=function(){var t=$("p-texte"),p=t.selectionEnd,a="\n\n## Mon sous-titre\n\n";t.setRangeText(a,p,p,"end");t.focus();t.setSelectionRange(p+5,p+a.length-2);garder()};
+function propre(t){return t.trim().replace(/\\/g,"").replace(/\s+/g," ").replace(/"([^"]*)"/g,"« $1 »").replace(/"/g,"'")}
+$("fp").addEventListener("submit",function(e){
+e.preventDefault();
+var t=propre($("p-titre").value),r=propre($("p-resume").value),q={};
+new Intl.DateTimeFormat("en-GB",{timeZone:"Africa/Casablanca",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date()).forEach(function(x){q[x.type]=x.value});
+var jour=q.year+"-"+q.month+"-"+q.day,s=t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/œ/g,"oe").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,70).replace(/-$/,"")||"article";
+nom=jour+"-"+s+".md";
+contenu='---\ntitle: "'+t+'"\ndate: '+jour+" "+q.hour+":"+q.minute+':00\nrubrique: "'+$("p-rub").value+'"\nimage: "'+$("p-image").value+'"\nresume: "'+r+'"\n---\n'+$("p-texte").value.trim()+"\n";
+$("p-partage").value=t+"\n\n"+r+"\n\n👉 "+site+s+"/";
+$("p-fin").hidden=false;$("p-fin").focus();$("p-fin").scrollIntoView();
+});
+function copier(t,suite){
+var z=document.createElement("textarea");z.value=t;document.body.appendChild(z);
+function secours(){z.select();document.execCommand("copy");fin()}
+function fin(){z.remove();if(suite)suite()}
+navigator.clipboard?navigator.clipboard.writeText(t).then(fin,secours):secours();
+}
+$("p-go").onclick=function(){copier(contenu);window.open("https://github.com/"+depot+"/new/main/_posts?filename="+encodeURIComponent(nom),"_blank","noopener")};
+$("p-copie").onclick=function(){copier($("p-partage").value,function(){$("p-copie").textContent="Copié"})};
+})();
+</script>

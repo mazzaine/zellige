@@ -16,8 +16,8 @@ layout: defaut
 {% include texte.html t=corps %}
 </div>
 {% assign adr = page.url | absolute_url | url_encode %}
-<div class="partage"><strong>Partager</strong><a target="_blank" rel="noopener" href="https://wa.me/?text={{ page.title | url_encode | replace: '+', '%20' }}%20{{ adr }}">WhatsApp</a><a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u={{ adr }}">Facebook</a><button type="button" id="copier">Copier le lien</button></div>
-{% assign plans = site.data["bons-plans"] %}{% if plans.size > 0 %}{% assign n = page.date | date: "%-d" | modulo: plans.size %}{% assign choisi = plans[n] %}{% include plan.html p=choisi %}{% endif %}
+<div class="partage"><strong>Partager</strong><a target="_blank" rel="noopener" href="https://wa.me/?text={{ page.title | url_encode | replace: '+', '%20' }}%20{{ adr }}">WhatsApp</a><a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u={{ adr }}">Facebook</a><a target="_blank" rel="noopener" href="https://t.me/share/url?url={{ adr }}&amp;text={{ page.title | url_encode | replace: '+', '%20' }}">Telegram</a><button type="button" id="copier">Copier le lien</button></div>
+{% assign choisi = nil %}{% for p in site.data["bons-plans"] %}{% if p.lien contains "://" %}{% assign choisi = p %}{% endif %}{% endfor %}{% if choisi %}{% include plan.html p=choisi %}{% endif %}
 </article>
 <section class="aussi"><h2 class="titre">À lire aussi</h2><div class="grille">
 {% assign nb = 0 %}{% for a in site.posts %}{% if nb < 3 and a.url != page.url and a.rubrique == page.rubrique %}{% assign nb = nb | plus: 1 %}{% include carte.html a=a %}{% endif %}{% endfor %}{% for a in site.posts %}{% if nb < 3 and a.rubrique != page.rubrique %}{% assign nb = nb | plus: 1 %}{% include carte.html a=a %}{% endif %}{% endfor %}

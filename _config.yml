@@ -13,6 +13,9 @@ mots_cles: "journal marocain, actualité Maroc, foot Maroc, Lions de l'Atlas, bu
 email_contact: "TON_EMAIL"
 formulaire: "TON_LIEN_FORMSPREE"
 
+# Ton dépôt GitHub (utilisé par la page /publier/)
+depot: "mazzaine/zellige"
+
 # Code de validation Google Search Console (seulement la partie content="...")
 google_validation: ""
 

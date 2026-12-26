@@ -144,6 +144,23 @@ aside h2{font-size:1.3rem;font-weight:800;font-stretch:85%;margin-bottom:6px}
 .plan code{font:600 .8rem/1.4 ui-monospace,Consolas,monospace;background:#fff3cf;padding:3px 7px}
 .plan small{color:var(--gris)}
 
+.plan.attente,.lecteur.attente{border:2px dashed #97a0b8;background:var(--voile);color:var(--gris)}
+.lecteur.attente{display:grid;place-content:center;justify-items:center;text-align:center;gap:4px;padding:10px}
+.attente strong{color:var(--encre);font-size:1.3rem;font-weight:850;letter-spacing:.03em}
+.intro-rub{max-width:68ch;color:#38415a;font-family:var(--texte);font-size:1.06rem}
+
+/* Page Publier */
+.publier{max-width:760px;margin-inline:auto;padding-block:30px 50px}
+.publier .contact{max-width:none}
+.publier select{border:1.5px solid var(--gris);padding:11px;font:inherit;font-size:16px;background:#fff;color:inherit;width:100%}
+.publier small{font-weight:400;color:var(--gris)}
+.publier img{width:240px;aspect-ratio:16/10;object-fit:cover}
+.publier .resultat{border:2px solid var(--encre);padding:20px;margin-top:26px;display:grid;gap:12px}
+.publier .resultat label{display:grid;gap:6px;font-weight:700}
+.publier .resultat textarea{width:100%;border:1.5px solid var(--gris);padding:11px;font:inherit;font-weight:400}
+.publier ol{margin:0;padding-left:1.3em}
+.publier .deuxieme{background:none;color:var(--encre);border:1.5px solid var(--encre)}
+
 /* Newsletter, formulaires, pied */
 .lettre{background:var(--bleu);color:#fff;padding-block:40px}
 .lettre .large{display:grid;grid-template-columns:1fr 1fr;gap:20px 48px;align-items:center}

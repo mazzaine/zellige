@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% assign desc = page.resume | default: page.description | default: site.description %}
-{% capture t %}{% if page.url == "/" %}{{ site.title }} : {{ site.slogan }}{% else %}{{ page.title }} | {{ site.title }}{% endif %}{% endcapture %}
+{% capture t %}{% if page.url == "/" %}{{ site.title }} : {{ site.slogan }}{% else %}{{ page.titre_google | default: page.title }} | {{ site.title }}{% endif %}{% endcapture %}
 {% assign img = page.image | default: "images/defaut.png" %}{% unless img contains "://" %}{% assign img = img | absolute_url %}{% endunless %}
 <title>{{ t | escape }}</title>
 <meta name="description" content="{{ desc | escape }}">
-<meta name="keywords" content="{% if page.rubrique %}{{ page.rubrique }}, {% endif %}{{ site.mots_cles | escape }}">
+<meta name="keywords" content="{% if page.rubrique %}{{ page.rubrique }}, {% endif %}{{ page.mots_cles | default: site.mots_cles | escape }}">
 <meta name="robots" content="{% if page.sitemap == false %}noindex, follow{% else %}index, follow, max-image-preview:large{% endif %}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <meta property="og:type" content="{% if page.rubrique %}article{% else %}website{% endif %}">
 <meta property="og:locale" content="fr_MA">
 <meta property="og:site_name" content="{{ site.title | escape }}">
-<meta property="og:title" content="{{ page.title | default: t | escape }}">
+<meta property="og:title" content="{{ page.titre_google | default: page.title | default: t | escape }}">
 <meta property="og:description" content="{{ desc | escape }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
 <meta property="og:image" content="{{ img }}">

@@ -3,7 +3,6 @@ title: "Qatar 2022 : comment les Lions de l'Atlas ont changé l'histoire"
 rubrique: "Foot"
 image: "images/ballon.png"
 resume: "Premier pays africain et arabe en demi-finale d'une Coupe du monde, le Maroc a signé un parcours que personne n'avait vu venir. Retour match par match."
-une: true
 ---
 Avant le tournoi, peu d'observateurs voyaient le Maroc sortir d'un groupe avec la Croatie, la Belgique et le Canada. Le sélectionneur, Walid Regragui, avait été nommé moins de trois mois plus tôt. La suite est entrée dans les livres.
 
