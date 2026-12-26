@@ -134,6 +134,7 @@ aside h2{font-size:1.3rem;font-weight:800;font-stretch:85%;margin-bottom:6px}
 .lecteur img,.lecteur iframe{width:100%;height:100%;object-fit:cover;border:0}
 .lecteur .jouer{position:absolute;inset:0;margin:auto;width:72px;height:72px;color:var(--safran);transition:transform .2s}
 .lecteur:hover .jouer{transform:rotate(22.5deg) scale(1.08)}
+.videos .chaine{display:inline-block;margin-top:28px;background:var(--safran);color:#11182b}
 .videos h3{font-size:1.12rem;font-weight:700;line-height:1.3;margin-top:12px}
 
 /* Bons plans */

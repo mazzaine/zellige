@@ -13,6 +13,9 @@ mots_cles: "journal marocain, actualité Maroc, foot Maroc, Lions de l'Atlas, bu
 email_contact: "TON_EMAIL"
 formulaire: "https://formspree.io/f/xqpbwypg"
 
+# Ta chaîne YouTube
+youtube: "https://www.youtube.com/channel/UC1S_MO7QBq6Ss1yK-6r_LNg"
+
 # Ton dépôt GitHub (utilisé par la page /publier/)
 depot: "mazzaine/zellige"
 

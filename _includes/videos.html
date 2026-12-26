@@ -1,3 +1,4 @@
 <div class="rangee">
 {% for v in site.data.videos %}<div>{% unless v.lien contains "://" %}<div class="lecteur attente"><strong>À REMPLACER</strong><span>Emplacement libre pour une vidéo YouTube</span></div>{% else %}<a class="lecteur" href="{{ v.lien | escape }}" target="_blank" rel="noopener" aria-label="Lire la vidéo : {{ v.titre | escape }}"><svg class="jouer" viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/><path d="M41 32 69 50 41 68Z" fill="#11182b"/></svg></a>{% endunless %}<h3>{{ v.titre | escape }}</h3></div>
 {% endfor %}</div>
+{% if site.youtube contains "://" %}<a class="bouton chaine" href="{{ site.youtube | escape }}" target="_blank" rel="noopener">Voir la chaîne YouTube</a>{% endif %}

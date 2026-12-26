@@ -69,7 +69,7 @@
 </div></section>
 </main>
 <footer><div class="large">
-<nav aria-label="Informations"><a href="{{ '/a-propos/' | relative_url }}">À propos</a><a href="{{ '/contact/' | relative_url }}">Contact</a><a href="{{ '/confidentialite/' | relative_url }}">Confidentialité</a><a href="{{ '/bons-plans/' | relative_url }}">Bons plans</a><a href="{{ '/videos/' | relative_url }}">Vidéos</a></nav>
+<nav aria-label="Informations"><a href="{{ '/a-propos/' | relative_url }}">À propos</a><a href="{{ '/contact/' | relative_url }}">Contact</a><a href="{{ '/confidentialite/' | relative_url }}">Confidentialité</a><a href="{{ '/bons-plans/' | relative_url }}">Bons plans</a><a href="{{ '/videos/' | relative_url }}">Vidéos</a>{% if site.youtube contains "://" %}<a href="{{ site.youtube | escape }}" target="_blank" rel="me noopener">YouTube</a>{% endif %}</nav>
 <p>© {{ site.time | date: "%Y" }} {{ site.title }}. Certains liens sont des liens d'affiliation. En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.</p>
 </div></footer>
 <div class="bulle" id="bulle" role="status" hidden></div>
