@@ -6,6 +6,8 @@ image: "https://images.unsplash.com/photo-1737927427538-9f9b4ea4ab02"
 image_alt: "Le ksar d'Aït-ben-Haddou et ses maisons en terre, au Maroc"
 credit: "Abdou Faiz / Unsplash"
 credit_lien: "https://unsplash.com/photos/lA-P8-vagrI"
+titre_google: "Films tournés au Maroc : lieux à visiter"
+description: "Aït-ben-Haddou, Ouarzazate, Essaouira, Erfoud : découvre les lieux du Maroc filmés dans Gladiator ou Game of Thrones, et nos conseils pour les visiter."
 resume: "De Gladiator à Game of Thrones, le Maroc a prêté ses paysages à de grandes productions. Voici les lieux que tu peux visiter."
 mots_cles: "films tournés au Maroc, Ouarzazate, Aït-ben-Haddou, Game of Thrones Maroc, Gladiator, Essaouira"
 choix: true

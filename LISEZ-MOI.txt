@@ -11,8 +11,16 @@ POUR CORRIGER UN ARTICLE
 - L'article le plus récent passe en premier sur l'accueil.
 - Pour le montrer dans « Nos guides à lire », ajoute sous le titre :  choix: true
 
+LES RÈGLES DE CHAQUE ARTICLE
+- Texte original, jamais copié d'un autre site.
+- Titre clair, introduction, sous-titres et conclusion.
+- 2 ou 3 liens vers d'autres articles du blog.
+- Sources citées pour les dates historiques et les chiffres.
+- Photo libre de droits, avec le nom du photographe.
+- Description Google d'environ 150 caractères (ligne description:).
+
 OÙ CHANGER LE RESTE
 - Nom, e-mail, publicité, AdSense : _config.yml
 - Vidéos : _data/videos.yml
 - Liens d'affiliation : _data/bons-plans.yml
-- Pages : a-propos.md, contact.html, confidentialite.md
+- Pages : a-propos.md, contact.html, confidentialite.md, liens-affilies.md

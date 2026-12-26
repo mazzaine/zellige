@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{% assign desc = page.resume | default: page.description | default: site.description %}
+{% assign desc = page.description | default: page.resume | default: site.description %}
 {% capture t %}{% if page.url == "/" %}{{ site.title }} : {{ site.slogan }}{% else %}{{ page.titre_google | default: page.title }} | {{ site.title }}{% endif %}{% endcapture %}
 {% assign img = page.image | default: "images/defaut.png" %}{% unless img contains "://" %}{% assign img = img | absolute_url %}{% endunless %}{% if img contains "images.unsplash.com" %}{% assign img = img | append: "?fm=jpg&fit=crop&q=75&w=1200&h=630" %}{% endif %}
 <title>{{ t | escape }}</title>
@@ -69,8 +69,8 @@
 </div></section>
 </main>
 <footer><div class="large">
-<nav aria-label="Informations"><a href="{{ '/a-propos/' | relative_url }}">À propos</a><a href="{{ '/contact/' | relative_url }}">Contact</a><a href="{{ '/confidentialite/' | relative_url }}">Confidentialité</a><a href="{{ '/bons-plans/' | relative_url }}">Bons plans</a><a href="{{ '/videos/' | relative_url }}">Vidéos</a>{% if site.youtube contains "://" %}<a href="{{ site.youtube | escape }}" target="_blank" rel="me noopener">YouTube</a>{% endif %}</nav>
-<p>© {{ site.time | date: "%Y" }} {{ site.title }}. Certains liens sont des liens d'affiliation. En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.</p>
+<nav aria-label="Informations"><a href="{{ '/a-propos/' | relative_url }}">À propos</a><a href="{{ '/contact/' | relative_url }}">Contact</a><a href="{{ '/confidentialite/' | relative_url }}">Politique de confidentialité</a><a href="{{ '/liens-affilies/' | relative_url }}">Liens affiliés</a><a href="{{ '/bons-plans/' | relative_url }}">Bons plans</a><a href="{{ '/videos/' | relative_url }}">Vidéos</a>{% if site.youtube contains "://" %}<a href="{{ site.youtube | escape }}" target="_blank" rel="me noopener">YouTube</a>{% endif %}</nav>
+<p>© {{ site.time | date: "%Y" }} {{ site.title }}. Certains liens peuvent être des liens affiliés, sans coût pour toi.{% assign amazon = site.data["bons-plans"] | where: "boutique", "Amazon" | map: "lien" | join: " " %}{% if amazon contains "://" %} En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.{% endif %}</p>
 </div></footer>
 <div class="bulle" id="bulle" role="status" hidden></div>
 <script src="{{ '/site.js' | relative_url }}"></script>

@@ -6,6 +6,8 @@ image: "https://images.unsplash.com/photo-1661166275135-574d38e94a6c"
 image_alt: "Personne debout sur une colline rocheuse, face à des montagnes enneigées"
 credit: "M. Ed. / Unsplash"
 credit_lien: "https://unsplash.com/photos/6RmTY6zTndc"
+titre_google: "Numéros d'urgence et sécurité au Maroc"
+description: "Police 19, gendarmerie 177, protection civile 15 : les numéros d'urgence au Maroc et les bons réflexes en ville, en montagne, en mer ou lors d'un séisme."
 resume: "Police, secours, gendarmerie : les numéros à garder dans ton téléphone, et les bons gestes en montagne, en mer ou en cas de séisme."
 mots_cles: "numéros d'urgence Maroc, sécurité voyage Maroc, police 19, protection civile 15, gendarmerie 177, séisme"
 redirect_from:

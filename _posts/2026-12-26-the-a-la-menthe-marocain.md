@@ -6,6 +6,8 @@ image: "https://images.unsplash.com/photo-1567708415681-d1d249e182eb"
 image_alt: "Verres remplis de feuilles de menthe fraîche"
 credit: "Massimo Adami / Unsplash"
 credit_lien: "https://unsplash.com/photos/Lj6OgKfNkdI"
+titre_google: "Thé à la menthe : histoire et recette"
+description: "L'histoire du thé à la menthe marocain, les ingrédients et la préparation en six étapes. Découvre aussi pourquoi on le verse toujours de haut, au Maroc."
 resume: "D'où vient le thé à la menthe, comment le préparer et pourquoi on le verse de haut : tout sur la boisson de l'accueil marocain."
 mots_cles: "thé à la menthe marocain, recette thé à la menthe, histoire du thé au Maroc, gunpowder, atay"
 choix: true

@@ -6,6 +6,8 @@ image: "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3"
 image_alt: "Foule devant une scène de concert éclairée, la nuit"
 credit: "Danny Howe / Unsplash"
 credit_lien: "https://unsplash.com/photos/bn-D2bCvpik"
+titre_google: "Cinq festivals du Maroc à connaître"
+description: "Gnaoua à Essaouira, musiques sacrées à Fès, Mawazine à Rabat, cinéma à Marrakech et fête des roses : cinq festivals marocains à découvrir sur place."
 resume: "Musique gnaoua, chants sacrés, cinéma ou roses : cinq festivals pour découvrir la culture marocaine, avec la ville et la période."
 mots_cles: "festivals Maroc, Mawazine, Gnaoua Essaouira, festival de Fès, fête des roses Kelaat M'Gouna"
 redirect_from:

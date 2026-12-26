@@ -8,10 +8,12 @@ description: "Page réservée pour préparer un nouvel article."
 <div class="large"><div class="publier" id="contenu">
 <h1 class="titre">Publier un article</h1>
 <p>Remplis les cases, puis clique sur le bouton. Seul le propriétaire du blog peut publier : GitHub demande son compte.</p>
+<h2 class="titre">Avant d'écrire</h2>
+<ul class="regles"><li>Écris ton propre texte. Ne copie jamais un article d'un autre site.</li><li>Commence par une courte introduction, ajoute des sous-titres et finis par une conclusion.</li><li>Ajoute 2 ou 3 liens vers d'autres articles du blog.</li><li>Cite tes sources pour les dates historiques et les chiffres. Si tu n'es pas sûr, dis-le ou enlève la phrase.</li><li>Utilise seulement une photo libre de droits (Unsplash, Pexels ou Pixabay) et note le nom du photographe.</li></ul>
 <form class="contact" id="fp">
 <label>Titre<input id="p-titre" required maxlength="90"></label>
 <label>Rubrique<select id="p-rub">{% for r in site.data.rubriques %}<option>{{ r.nom }}</option>{% endfor %}</select></label>
-<label>Résumé en une ou deux phrases<textarea id="p-resume" rows="3" required maxlength="220"></textarea></label>
+<label>Résumé en une ou deux phrases, environ 150 caractères<textarea id="p-resume" rows="3" required maxlength="220"></textarea></label>
 <label>Image<select id="p-image">{% for f in site.static_files %}{% if f.path contains '/images/' and f.extname != '.svg' %}<option value="{{ f.path | remove_first: '/' }}">{{ f.basename }}</option>{% endif %}{% endfor %}</select>
 <small>Pour utiliser ta photo, <a href="https://github.com/{{ site.depot }}/upload/main/images" target="_blank" rel="noopener">ajoute-la d'abord ici</a>, attends deux minutes, puis recharge cette page.</small></label>
 <img id="p-vue" alt="Aperçu de l'image choisie">

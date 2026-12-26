@@ -6,6 +6,8 @@ image: "https://images.unsplash.com/photo-1758899183465-6810516a3d0b"
 image_alt: "La mosquée Hassan-II de Casablanca et un drapeau marocain sous un ciel bleu"
 credit: "Arman Khalili / Unsplash"
 credit_lien: "https://unsplash.com/photos/UPp3qJaxhBs"
+titre_google: "Six villes à visiter au Maroc"
+description: "Que voir à Casablanca, Rabat, Tanger, Marrakech, Fès et Agadir ? Notre guide simple des six villes marocaines du Mondial 2030, avec un ordre de visite."
 resume: "Casablanca, Rabat, Tanger, Marrakech, Fès et Agadir : ce qu'il faut voir en premier dans les six villes marocaines du Mondial 2030."
 mots_cles: "villes à visiter Maroc, Mondial 2030 villes, que voir à Casablanca, Rabat, Tanger, Marrakech, Fès, Agadir"
 une: true

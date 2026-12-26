@@ -6,6 +6,8 @@ image: "https://images.unsplash.com/photo-1609755790602-2c5233f7692d"
 image_alt: "Étal de fruits et de légumes sous les arcades d'un marché"
 credit: "Mayeur Pascal / Unsplash"
 credit_lien: "https://unsplash.com/photos/RE8mloqszCw"
+titre_google: "Visiter le Maroc avec un petit budget"
+description: "Visites gratuites, repas simples, transports et souks : nos conseils pour visiter le Maroc avec un petit budget et profiter de chaque ville sans te priver."
 resume: "Médinas, places, plages et marchés : beaucoup de belles choses sont gratuites au Maroc. Nos idées pour voyager bien sans trop dépenser."
 mots_cles: "voyage pas cher Maroc, petit budget Maroc, visites gratuites Maroc, manger pas cher Maroc"
 redirect_from:

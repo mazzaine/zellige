@@ -6,6 +6,8 @@ image: "https://images.unsplash.com/photo-1675162648912-c09b7a82d7b9"
 image_alt: "Façade de la gare de Marrakech, avec sa grande arche décorée"
 credit: "Linda Gerbec / Unsplash"
 credit_lien: "https://unsplash.com/photos/zK5LtywAh9Y"
+titre_google: "Train au Maroc : Al Boraq et autres lignes"
+description: "Al Boraq, trains classiques et cars Supratours : quelles villes relier, combien de temps prévoir et comment choisir ton billet de train au Maroc, simplement."
 resume: "Al Boraq, trains classiques et cars Supratours : quelles villes relier, combien de temps prévoir et comment bien choisir ton billet."
 mots_cles: "train Maroc, Al Boraq, ONCF, train Tanger Casablanca, train Marrakech, Supratours"
 choix: true
@@ -41,6 +43,8 @@ Il n'y a pas de train pour Agadir, Essaouira ou Ouarzazate. Supratours, une fili
 
 En une semaine, tu peux faire Tanger, Rabat, Casablanca, puis Marrakech, toujours dans le même sens. Avec trois jours de plus, ajoute Meknès et Fès.
 
-Pour savoir quoi voir à chaque arrêt, ouvre notre guide des [six villes marocaines à visiter]({{ '/article/mondial-2030-six-villes-a-visiter/' | relative_url }}). Si tu arrives de l'étranger, vérifie aussi [l'heure au Maroc]({{ '/article/heure-au-maroc/' | relative_url }}) : ton téléphone peut se tromper d'une heure et te faire rater ton train.
+## À retenir
+
+Le train suffit pour le nord et le centre, et le car prend la suite vers le sud. Pour savoir quoi voir à chaque arrêt, ouvre notre guide des [six villes marocaines à visiter]({{ '/article/mondial-2030-six-villes-a-visiter/' | relative_url }}). Si tu arrives de l'étranger, vérifie aussi [l'heure au Maroc]({{ '/article/heure-au-maroc/' | relative_url }}) : ton téléphone peut se tromper d'une heure et te faire rater ton train.
 
 *Sources : Wikipédia, articles sur Al Boraq, l'ONCF et Supratours. Les horaires et les prix changent : vérifie-les auprès de l'ONCF avant de partir.*

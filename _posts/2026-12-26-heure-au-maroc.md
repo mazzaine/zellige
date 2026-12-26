@@ -6,6 +6,8 @@ image: "https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c"
 image_alt: "Horloge ronde accrochée à un mur blanc"
 credit: "Ocean Ng / Unsplash"
 credit_lien: "https://unsplash.com/photos/L0xOtAnv94Y"
+titre_google: "Quelle heure est-il au Maroc ?"
+description: "Le Maroc est à l'heure GMT toute l'année depuis septembre 2026. Décalage horaire avec la France, la Belgique, l'Espagne et le Québec, et conseils utiles."
 resume: "Le Maroc est repassé à l'heure GMT en septembre 2026. Voici le décalage avec la France, la Belgique, l'Espagne et le Canada."
 mots_cles: "heure au Maroc, décalage horaire Maroc France, GMT Maroc, décalage Maroc Canada, Ramadan 2027"
 redirect_from:
