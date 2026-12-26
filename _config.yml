@@ -11,7 +11,7 @@ mots_cles: "journal marocain, actualité Maroc, foot Maroc, Lions de l'Atlas, bu
 
 # Ton e-mail (page Contact) et ton lien formspree.io (messages et newsletter)
 email_contact: "TON_EMAIL"
-formulaire: "TON_LIEN_FORMSPREE"
+formulaire: "https://formspree.io/f/xqpbwypg"
 
 # Ton dépôt GitHub (utilisé par la page /publier/)
 depot: "mazzaine/zellige"
