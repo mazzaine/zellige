@@ -1,7 +1,10 @@
 ---
 title: "Week-end sans dépenser : cinq idées près de chez toi"
 rubrique: "Divertissement"
-image: "images/weekend.png"
+image: "https://images.unsplash.com/photo-1690827286637-18c0b8bc0b57"
+image_alt: "Deux amies assises sur une couverture dans un parc"
+credit: "lo lindo / Unsplash"
+credit_lien: "https://unsplash.com/photos/y8FOyS3wPD4"
 resume: "Pas besoin d'un gros budget pour passer deux belles journées. Voici des idées simples, seul, en couple ou en famille."
 mots_cles: "sortie gratuite Maroc, week-end pas cher, idées week-end, activités famille Maroc"
 ---

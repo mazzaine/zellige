@@ -2,7 +2,10 @@
 title: "Yennayer 2977 : pourquoi le 14 janvier est férié au Maroc"
 date: 2026-12-26 15:30:00
 rubrique: "News"
-image: "images/yennayer.png"
+image: "https://images.unsplash.com/photo-1541518763669-27fef04b14ea"
+image_alt: "Plat marocain aux légumes servi dans une assiette décorée"
+credit: "Louis Hansel / Unsplash"
+credit_lien: "https://unsplash.com/photos/k2ZCm7LCj8E"
 resume: "Le nouvel an amazigh tombe bientôt. D'où vient cette fête, pourquoi compte-t-on 2977 et que prépare-t-on à manger ?"
 mots_cles: "Yennayer, nouvel an amazigh, 14 janvier férié Maroc, 2977, calendrier amazigh, rfissa"
 ---

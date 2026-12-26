@@ -1,7 +1,10 @@
 ---
 title: "Budget : la méthode 50/30/20 avec un salaire de 6 000 dirhams"
 rubrique: "Business"
-image: "images/budget.png"
+image: "https://images.unsplash.com/photo-1607863680198-23d4b2565df0"
+image_alt: "Tirelire rouge en forme de cochon et quelques pièces sur une table"
+credit: "Andre Taissin / Unsplash"
+credit_lien: "https://unsplash.com/photos/5OUMf1Mr5pU"
 resume: "Une règle facile à retenir pour savoir où part ton argent et commencer à épargner, même un peu."
 mots_cles: "méthode 50/30/20, budget 6000 dirhams, épargner Maroc, gérer son argent"
 choix: true

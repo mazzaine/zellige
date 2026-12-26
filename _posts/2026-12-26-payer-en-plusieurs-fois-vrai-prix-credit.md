@@ -2,7 +2,10 @@
 title: "« Seulement 570 DH par mois » : combien ça coûte vraiment ?"
 date: 2026-12-26 12:30:00
 rubrique: "Business"
-image: "images/credit.png"
+image: "https://images.unsplash.com/photo-1709880945165-d2208c6ad2ec"
+image_alt: "Calculatrice posée sur des documents, près d'un ordinateur"
+credit: "Jakub Żerdzicki / Unsplash"
+credit_lien: "https://unsplash.com/photos/8wLZi9OhsWU"
 resume: "Payer en plusieurs fois paraît indolore. Un petit calcul de trente secondes montre le vrai prix, et peut t'éviter une mauvaise surprise."
 mots_cles: "crédit Maroc, crédit à la consommation, payer en plusieurs fois, TEG, budget, dettes, argent"
 ---

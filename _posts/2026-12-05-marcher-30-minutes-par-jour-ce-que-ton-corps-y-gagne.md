@@ -1,7 +1,10 @@
 ---
 title: "Marcher 30 minutes par jour : ce que ton corps y gagne"
 rubrique: "Santé"
-image: "images/marche.png"
+image: "https://images.unsplash.com/photo-1780211662824-819052bb0129"
+image_alt: "Pas d'une personne qui marche sur un trottoir"
+credit: "Jan Ledermann / Unsplash"
+credit_lien: "https://unsplash.com/photos/gfX0aDUpwTI"
 resume: "Pas de salle, pas d'abonnement, pas de matériel. La marche rapide est l'une des activités les plus accessibles."
 mots_cles: "marche 30 minutes par jour, bienfaits de la marche, marche rapide, activité physique, santé du cœur"
 ---

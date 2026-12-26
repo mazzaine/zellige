@@ -2,7 +2,10 @@
 title: "Une femme à la tête du gouvernement : qui est Fatima Ezzahra El Mansouri ?"
 date: 2026-12-26 14:30:00
 rubrique: "Politique"
-image: "images/cheffe.png"
+image: "https://images.unsplash.com/photo-1737921650058-200b00360ada"
+image_alt: "La tour Hassan et ses colonnes, à Rabat, au coucher du soleil"
+credit: "Hongbin / Unsplash"
+credit_lien: "https://unsplash.com/photos/QOse_cZFWzo"
 resume: "C'est une première dans l'histoire du Maroc. Son parcours, sa majorité et ce que fait vraiment une cheffe du gouvernement."
 mots_cles: "Fatima Ezzahra El Mansouri, cheffe du gouvernement, gouvernement marocain 2026, PAM, élections 2026 Maroc, Parlement"
 ---

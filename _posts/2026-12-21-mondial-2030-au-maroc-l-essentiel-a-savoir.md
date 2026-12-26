@@ -1,7 +1,10 @@
 ---
 title: "Mondial 2030 au Maroc : l'essentiel à savoir"
 rubrique: "Foot"
-image: "images/stade.png"
+image: "https://images.unsplash.com/photo-1486286701208-1d58e9338013"
+image_alt: "Ballon de football posé sur la pelouse"
+credit: "Peter Glaser / Unsplash"
+credit_lien: "https://unsplash.com/photos/qWs_Wa1JrKM"
 resume: "Pays organisateurs, villes marocaines, grand stade : les points clés pour comprendre la Coupe du monde 2030."
 mots_cles: "Mondial 2030, Coupe du monde 2030 Maroc, Grand stade Hassan II, villes Mondial 2030"
 choix: true

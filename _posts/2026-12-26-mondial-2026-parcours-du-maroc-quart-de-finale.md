@@ -2,7 +2,10 @@
 title: "Mondial 2026 : le Maroc a encore marqué l'histoire"
 date: 2026-12-26 15:00:00
 rubrique: "Foot"
-image: "images/mondial.png"
+image: "https://images.unsplash.com/photo-1739117244920-7913d0330849"
+image_alt: "Drapeau du Maroc flottant au-dessus d'un toit de tuiles vertes"
+credit: "Chris Boland / Unsplash"
+credit_lien: "https://unsplash.com/photos/LyGRIOcguJ8"
 resume: "Un nul contre le Brésil, un scénario fou contre les Pays-Bas, puis la France : retour sur les six matchs des Lions de l'Atlas."
 mots_cles: "Mondial 2026, Maroc, Lions de l'Atlas, quart de finale, Maroc France, Maroc Pays-Bas, Saibari, Mohamed Ouahbi"
 ---

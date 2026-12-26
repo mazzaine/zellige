@@ -2,7 +2,10 @@
 title: "Entretien d'embauche : 5 questions pièges et comment y répondre"
 date: 2026-12-26 14:00:00
 rubrique: "Business"
-image: "images/entretien.png"
+image: "https://images.unsplash.com/photo-1573497620053-ea5300f94f21"
+image_alt: "Deux femmes discutent autour d'une table dans un bureau"
+credit: "Christina @ wocintechchat.com M / Unsplash"
+credit_lien: "https://unsplash.com/photos/eF7HN40WbAQ"
 resume: "« Parlez-moi de vous » semble facile. C'est pourtant là que beaucoup de candidats perdent des points. Voici des réponses simples à préparer."
 mots_cles: "entretien d'embauche Maroc, questions pièges, emploi Maroc, recrutement, premier emploi, salaire"
 ---

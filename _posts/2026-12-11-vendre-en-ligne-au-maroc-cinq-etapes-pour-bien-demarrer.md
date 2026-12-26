@@ -1,7 +1,10 @@
 ---
 title: "Vendre en ligne au Maroc : cinq étapes pour bien démarrer"
 rubrique: "Business"
-image: "images/colis.png"
+image: "https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55"
+image_alt: "Un livreur remet un colis en carton à une cliente"
+credit: "RoseBox رز باکس / Unsplash"
+credit_lien: "https://unsplash.com/photos/BFdSCxmqvYc"
 resume: "Pas besoin d'un gros budget pour tester une idée. Il faut surtout avancer dans le bon ordre."
 mots_cles: "vendre en ligne Maroc, e-commerce Maroc, paiement à la livraison, boutique WhatsApp"
 ---

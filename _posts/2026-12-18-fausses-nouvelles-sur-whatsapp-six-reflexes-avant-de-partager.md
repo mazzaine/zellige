@@ -1,7 +1,10 @@
 ---
 title: "Fausses nouvelles sur WhatsApp : six réflexes avant de partager"
 rubrique: "News"
-image: "images/loupe.png"
+image: "https://images.unsplash.com/photo-1587573578181-f3342274f4c7"
+image_alt: "Main tenant un téléphone ouvert sur l'application WhatsApp"
+credit: "Mika Baumeister / Unsplash"
+credit_lien: "https://unsplash.com/photos/uKdkh25_wc0"
 resume: "Une vidéo choquante, un message « à transférer d'urgence » : prends une minute pour vérifier. Voici comment faire."
 mots_cles: "fausses nouvelles, fake news WhatsApp, vérifier une information, vérifier une image"
 choix: true

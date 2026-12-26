@@ -2,7 +2,10 @@
 title: "Botola 2026-2027 : tout comprendre avant le prochain match"
 date: 2026-12-26 13:00:00
 rubrique: "Foot"
-image: "images/botola.png"
+image: "https://images.unsplash.com/photo-1569531955323-33c6b2dca44b"
+image_alt: "Match de football dans un stade rempli de supporters"
+credit: "Alex Azabache / Unsplash"
+credit_lien: "https://unsplash.com/photos/1cPWeb3Ud30"
 resume: "Un champion venu de Fès, trois clubs promus et une place en Afrique à gagner. Le guide simple pour suivre la saison."
 mots_cles: "Botola Pro 2026-2027, championnat du Maroc, MAS Fès, Wydad, Raja, RS Berkane, AS FAR, promus Botola"
 ---

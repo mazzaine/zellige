@@ -2,6 +2,7 @@
 title: "Comment fonctionne le Parlement marocain ?"
 rubrique: "Politique"
 image: "images/parlement.png"
+image_alt: "Dessin d'un bâtiment à colonnes, symbole du Parlement"
 resume: "Deux chambres, des élus choisis de façon différente et un rôle précis : le Parlement expliqué sans jargon."
 mots_cles: "Parlement marocain, Chambre des représentants, Chambre des conseillers, article 47, Constitution 2011"
 ---

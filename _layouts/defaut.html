@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% assign desc = page.resume | default: page.description | default: site.description %}
 {% capture t %}{% if page.url == "/" %}{{ site.title }} : {{ site.slogan }}{% else %}{{ page.titre_google | default: page.title }} | {{ site.title }}{% endif %}{% endcapture %}
-{% assign img = page.image | default: "images/defaut.png" %}{% unless img contains "://" %}{% assign img = img | absolute_url %}{% endunless %}
+{% assign img = page.image | default: "images/defaut.png" %}{% unless img contains "://" %}{% assign img = img | absolute_url %}{% endunless %}{% if img contains "images.unsplash.com" %}{% assign img = img | append: "?fm=jpg&fit=crop&q=75&w=1200&h=630" %}{% endif %}
 <title>{{ t | escape }}</title>
 <meta name="description" content="{{ desc | escape }}">
 <meta name="keywords" content="{% if page.rubrique %}{{ page.rubrique }}, {% endif %}{{ page.mots_cles | default: site.mots_cles | escape }}">
@@ -17,7 +17,8 @@
 <meta property="og:title" content="{{ page.titre_google | default: page.title | default: t | escape }}">
 <meta property="og:description" content="{{ desc | escape }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
-<meta property="og:image" content="{{ img }}">
+<meta property="og:image" content="{{ img | escape }}">
+{% if page.image_alt %}<meta property="og:image:alt" content="{{ page.image_alt | escape }}">{% endif %}
 <meta name="twitter:card" content="summary_large_image">
 {% if site.google_validation != "" %}<meta name="google-site-verification" content="{{ site.google_validation }}">{% endif %}
 {% if page.rubrique %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":{{ page.title | jsonify }},"description":{{ desc | jsonify }},"image":[{{ img | jsonify }}],"datePublished":"{{ page.date | date_to_xmlschema }}","articleSection":{{ page.rubrique | jsonify }},"inLanguage":"fr","mainEntityOfPage":{{ page.url | absolute_url | jsonify }},"author":{"@type":"Organization","name":{{ site.title | jsonify }}},"publisher":{"@type":"Organization","name":{{ site.title | jsonify }}}}</script>
@@ -26,6 +27,7 @@
 {% if site.adsense_client != "" %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsense_client }}" crossorigin="anonymous"></script>{% endif %}
 <link rel="icon" href="{{ '/images/icone.svg' | relative_url }}">
 <link rel="alternate" type="application/atom+xml" href="{{ '/feed.xml' | relative_url }}" title="{{ site.title | escape }}">
+<link rel="preconnect" href="https://images.unsplash.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..900&family=Source+Serif+4:opsz,wght@8..60,400..700&display=swap">

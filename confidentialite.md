@@ -16,6 +16,6 @@ Ce site peut utiliser Google AdSense. Google et ses partenaires utilisent des co
 
 Certains liens mènent vers Amazon, Jumia ou AliExpress. Ces sites peuvent déposer un cookie pour savoir que tu viens de chez nous.
 
-## Vidéos et polices
+## Photos, vidéos et polices
 
-Les vidéos sont hébergées par YouTube et se chargent seulement quand tu cliques dessus. Les miniatures des vidéos et les polices d'écriture viennent aussi de serveurs de Google.
+Les photos des articles se chargent depuis les serveurs d'Unsplash. Les vidéos sont hébergées par YouTube et se chargent seulement quand tu cliques dessus. Les miniatures des vidéos et les polices d'écriture viennent aussi de serveurs de Google.

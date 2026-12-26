@@ -1,7 +1,10 @@
 ---
 title: "Commune, province, région : qui s'occupe de quoi ?"
 rubrique: "Politique"
-image: "images/villes.png"
+image: "https://images.unsplash.com/photo-1544517333-3ceafba4d01b"
+image_alt: "Rue animée d'une ville marocaine, avec un minaret au fond"
+credit: "Jimmy Hassa / Unsplash"
+credit_lien: "https://unsplash.com/photos/HaVi2eOrydo"
 resume: "Une route abîmée, un acte de naissance, un projet d'autoroute : à chaque problème son interlocuteur."
 mots_cles: "commune Maroc, province, région Maroc, collectivités territoriales, Chikaya, réclamation"
 choix: true

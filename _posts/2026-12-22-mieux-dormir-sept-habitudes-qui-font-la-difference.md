@@ -1,7 +1,10 @@
 ---
 title: "Mieux dormir : sept habitudes qui font la différence"
 rubrique: "Santé"
-image: "images/sommeil.png"
+image: "https://images.unsplash.com/photo-1429117237875-aa29229d99f0"
+image_alt: "Lit défait dans une chambre sombre"
+credit: "Quin Stevenson / Unsplash"
+credit_lien: "https://unsplash.com/photos/3oyeaivM_fE"
 resume: "Un adulte a besoin d'au moins sept heures de sommeil. Quelques changements simples aident à les retrouver."
 mots_cles: "mieux dormir, sommeil, insomnie, habitudes sommeil, sieste"
 choix: true

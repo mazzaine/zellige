@@ -1,7 +1,10 @@
 ---
 title: "Thé à la menthe : réduire le sucre sans perdre le plaisir"
 rubrique: "Santé"
-image: "images/the.png"
+image: "https://images.unsplash.com/photo-1567708415681-d1d249e182eb"
+image_alt: "Verres remplis de feuilles de menthe fraîche"
+credit: "Massimo Adami / Unsplash"
+credit_lien: "https://unsplash.com/photos/Lj6OgKfNkdI"
 resume: "Il fait partie de l'accueil marocain. Mais verre après verre, le sucre s'accumule. Voici comment en mettre moins, en douceur."
 mots_cles: "thé à la menthe, réduire le sucre, sucre thé marocain, diabète, OMS sucre"
 ---

@@ -1,7 +1,10 @@
 ---
 title: "Choisir un smartphone pas cher sans se tromper"
 rubrique: "Technologie"
-image: "images/telephone.png"
+image: "https://images.unsplash.com/photo-1584006682522-dc17d6c0d9ac"
+image_alt: "Quatre smartphones de couleurs différentes tenus en éventail"
+credit: "Daniel Romero / Unsplash"
+credit_lien: "https://unsplash.com/photos/jcJFOwBTEck"
 resume: "Mémoire, batterie, mises à jour : ce qui compte vraiment, et ce qui sert surtout à faire joli sur l'affiche."
 mots_cles: "smartphone pas cher Maroc, choisir un téléphone, téléphone reconditionné, vérifier IMEI"
 choix: true

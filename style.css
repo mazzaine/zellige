@@ -56,6 +56,10 @@ nav.menu{position:sticky;top:0;z-index:10;background:var(--encre);color:#fff}
 /* Images */
 .vignette{display:block;aspect-ratio:16/10;overflow:hidden;background:var(--c,var(--encre));color:var(--c)}
 .vignette>svg,.vignette>img{width:100%;height:100%;object-fit:cover}
+.photo{min-width:0}
+.photo figcaption{margin-top:5px;color:var(--gris);font-size:.75rem;line-height:1.3;overflow-wrap:anywhere}
+.photo figcaption a{position:relative;z-index:1;color:inherit;text-decoration:none}
+.photo figcaption a:hover{text-decoration:underline}
 .rub{display:inline-flex;align-items:center;gap:7px;color:var(--c);font-weight:700;font-size:.92rem;text-decoration:none}
 .rub svg{width:13px;flex:none}
 .meta{color:var(--gris);font-size:.87rem}

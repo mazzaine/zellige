@@ -1,7 +1,10 @@
 ---
 title: "Auto-entrepreneur au Maroc : le statut expliqué aux débutants"
 rubrique: "Business"
-image: "images/boutique.png"
+image: "https://images.unsplash.com/photo-1449247666642-264389f5f5b1"
+image_alt: "Une personne prépare un colis dans un petit atelier"
+credit: "Bench Accounting / Unsplash"
+credit_lien: "https://unsplash.com/photos/MGaFENpDCsw"
 resume: "Vendre en ligne, donner des cours, réparer des téléphones : ce statut permet de travailler à son compte légalement. Voici comment il fonctionne."
 mots_cles: "auto-entrepreneur Maroc, statut auto-entrepreneur, plafond 500 000 dirhams, impôt auto-entrepreneur"
 ---

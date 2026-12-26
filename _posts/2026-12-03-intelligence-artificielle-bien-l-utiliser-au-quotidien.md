@@ -1,7 +1,10 @@
 ---
 title: "Intelligence artificielle : bien l'utiliser au quotidien"
 rubrique: "Technologie"
-image: "images/ia.png"
+image: "https://images.unsplash.com/photo-1745674684539-d90293d659a9"
+image_alt: "Ordinateur portable ouvert sur un assistant d'intelligence artificielle"
+credit: "Aerps.com / Unsplash"
+credit_lien: "https://unsplash.com/photos/bUUrG6CMHiA"
 resume: "Écrire une lettre, réviser un cours, traduire un texte : ces outils rendent service, à condition de connaître leurs limites."
 mots_cles: "intelligence artificielle, assistant IA, bien utiliser l'IA, IA pour étudier, limites de l'IA"
 ---

@@ -2,7 +2,10 @@
 title: "GMT+1, c'est fini : ce que le retour à l'heure GMT a changé"
 date: 2026-12-26 13:30:00
 rubrique: "News"
-image: "images/horloge.png"
+image: "https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c"
+image_alt: "Horloge ronde accrochée à un mur blanc"
+credit: "Ocean Ng / Unsplash"
+credit_lien: "https://unsplash.com/photos/L0xOtAnv94Y"
 resume: "Après huit ans de débat, le Maroc a reculé ses montres pour de bon. Ce que cela change pour l'école, le Ramadan et les appels à l'étranger."
 mots_cles: "GMT+1 Maroc, heure GMT Maroc, changement d'heure Maroc, heure légale, Ramadan 2027, heure France Maroc"
 ---

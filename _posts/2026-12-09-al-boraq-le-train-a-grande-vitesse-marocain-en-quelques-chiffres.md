@@ -2,6 +2,7 @@
 title: "Al Boraq : le train à grande vitesse marocain en quelques chiffres"
 rubrique: "News"
 image: "images/train.png"
+image_alt: "Dessin d'un train à grande vitesse"
 resume: "Mis en service en 2018, il relie Tanger à Casablanca en un peu plus de deux heures. Ce qu'il a changé pour les voyageurs."
 mots_cles: "Al Boraq, TGV Maroc, train Tanger Casablanca, LGV Kénitra Marrakech, ONCF"
 ---

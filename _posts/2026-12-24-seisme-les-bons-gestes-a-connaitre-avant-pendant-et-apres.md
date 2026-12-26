@@ -1,7 +1,10 @@
 ---
 title: "Séisme : les bons gestes à connaître avant, pendant et après"
 rubrique: "News"
-image: "images/seisme.png"
+image: "https://images.unsplash.com/photo-1669027108349-a9bea2bec1d5"
+image_alt: "Longue fissure sur un mur clair"
+credit: "AYOUB AALLAGUI / Unsplash"
+credit_lien: "https://unsplash.com/photos/7dhK2f9SUDY"
 resume: "Le séisme d'Al Haouz a rappelé que le risque existe au Maroc. Quelques réflexes simples peuvent sauver des vies."
 mots_cles: "séisme Maroc, tremblement de terre, Al Haouz, gestes séisme, numéros d'urgence Maroc"
 ---

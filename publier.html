@@ -15,6 +15,8 @@ description: "Page de la rédaction pour préparer un nouvel article."
 <label>Image<select id="p-image">{% for f in site.static_files %}{% if f.path contains '/images/' and f.extname != '.svg' %}<option value="{{ f.path | remove_first: '/' }}">{{ f.basename }}</option>{% endif %}{% endfor %}</select>
 <small>Pour utiliser ta photo, <a href="https://github.com/{{ site.depot }}/upload/main/images" target="_blank" rel="noopener">ajoute-la d'abord ici</a>, attends deux minutes, puis recharge cette page.</small></label>
 <img id="p-vue" alt="Aperçu de l'image choisie">
+<label>Ce que l'on voit sur l'image<input id="p-alt" maxlength="120" placeholder="Exemple : un ballon posé sur la pelouse"></label>
+<label>Crédit de la photo<input id="p-credit" maxlength="80" placeholder="Exemple : Prénom Nom / Pexels"><small>Laisse vide pour une image dessinée.</small></label>
 <label>Texte de l'article<textarea id="p-texte" rows="16" required></textarea><small>Laisse une ligne vide entre deux paragraphes.</small></label>
 <button type="button" class="bouton deuxieme" id="p-sous">Ajouter un sous-titre</button>
 <button class="bouton">Préparer mon article</button>
@@ -29,7 +31,7 @@ description: "Page de la rédaction pour préparer un nouvel article."
 </div></div>
 <script>
 (function(){
-var $=function(i){return document.getElementById(i)},ids=["p-titre","p-rub","p-resume","p-image","p-texte"],nom="",contenu="";
+var $=function(i){return document.getElementById(i)},ids=["p-titre","p-rub","p-resume","p-image","p-alt","p-credit","p-texte"],nom="",contenu="";
 var racine={{ "/" | relative_url | jsonify }},site={{ "/article/" | absolute_url | jsonify }},depot={{ site.depot | jsonify }};
 try{var d=JSON.parse(localStorage.getItem("brouillon")||"{}");ids.forEach(function(i){if(d[i])$(i).value=d[i]})}catch(e){}
 function vue(){$("p-vue").src=racine+$("p-image").value}
@@ -39,11 +41,11 @@ $("p-sous").onclick=function(){var t=$("p-texte"),p=t.selectionEnd,a="\n\n## Mon
 function propre(t){return t.trim().replace(/\\/g,"").replace(/\s+/g," ").replace(/"([^"]*)"/g,"« $1 »").replace(/"/g,"'")}
 $("fp").addEventListener("submit",function(e){
 e.preventDefault();
-var t=propre($("p-titre").value),r=propre($("p-resume").value),q={};
+var t=propre($("p-titre").value),r=propre($("p-resume").value),alt=propre($("p-alt").value),cr=propre($("p-credit").value),q={};
 new Intl.DateTimeFormat("en-GB",{timeZone:"Africa/Casablanca",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date()).forEach(function(x){q[x.type]=x.value});
 var jour=q.year+"-"+q.month+"-"+q.day,s=t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/œ/g,"oe").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,70).replace(/-$/,"")||"article";
 nom=jour+"-"+s+".md";
-contenu='---\ntitle: "'+t+'"\ndate: '+jour+" "+q.hour+":"+q.minute+':00\nrubrique: "'+$("p-rub").value+'"\nimage: "'+$("p-image").value+'"\nresume: "'+r+'"\n---\n'+$("p-texte").value.trim()+"\n";
+contenu='---\ntitle: "'+t+'"\ndate: '+jour+" "+q.hour+":"+q.minute+':00\nrubrique: "'+$("p-rub").value+'"\nimage: "'+$("p-image").value+'"'+(alt?'\nimage_alt: "'+alt+'"':'')+(cr?'\ncredit: "'+cr+'"':'')+'\nresume: "'+r+'"\n---\n'+$("p-texte").value.trim()+"\n";
 $("p-partage").value=t+"\n\n"+r+"\n\n👉 "+site+s+"/";
 $("p-fin").hidden=false;$("p-fin").focus();$("p-fin").scrollIntoView();
 });

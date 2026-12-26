@@ -1,7 +1,10 @@
 ---
 title: "Le hors-jeu enfin expliqué simplement"
 rubrique: "Foot"
-image: "images/horsjeu.png"
+image: "https://images.unsplash.com/photo-1568495262088-4289581907ca"
+image_alt: "Arbitre assistant au bord du terrain, drapeau à la main"
+credit: "Catia Climovich / Unsplash"
+credit_lien: "https://unsplash.com/photos/7pQ1524JmRc"
 resume: "C'est la règle qui crée le plus de disputes au café. En cinq minutes, tu sauras l'expliquer à tout le monde."
 mots_cles: "hors-jeu, règle du hors-jeu, hors-jeu expliqué, règles du football"
 ---

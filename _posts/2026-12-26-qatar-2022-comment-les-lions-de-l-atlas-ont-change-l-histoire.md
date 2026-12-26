@@ -1,7 +1,10 @@
 ---
 title: "Qatar 2022 : comment les Lions de l'Atlas ont changé l'histoire"
 rubrique: "Foot"
-image: "images/ballon.png"
+image: "https://images.unsplash.com/photo-1709633663809-91725746b828"
+image_alt: "Le stade 974 de Doha, au Qatar, construit avec des conteneurs colorés"
+credit: "拜耳 闫 / Unsplash"
+credit_lien: "https://unsplash.com/photos/kKgxER5KoiQ"
 resume: "Premier pays africain et arabe en demi-finale d'une Coupe du monde, le Maroc a signé un parcours que personne n'avait vu venir. Retour match par match."
 mots_cles: "Qatar 2022, Maroc demi-finale, Lions de l'Atlas, Walid Regragui, Bounou, Hakimi panenka"
 ---

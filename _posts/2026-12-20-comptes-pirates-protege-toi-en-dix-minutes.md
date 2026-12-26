@@ -1,7 +1,10 @@
 ---
 title: "Comptes piratés : protège-toi en dix minutes"
 rubrique: "Technologie"
-image: "images/cadenas.png"
+image: "https://images.unsplash.com/photo-1603899122634-f086ca5f5ddd"
+image_alt: "Téléphone affichant un cadenas, sur un fond jaune"
+credit: "Franck / Unsplash"
+credit_lien: "https://unsplash.com/photos/DoWZMPZ-M9s"
 resume: "Facebook, Instagram, WhatsApp, e-mail : trois réglages bloquent la plupart des attaques. Fais-les aujourd'hui."
 mots_cles: "compte piraté, sécurité WhatsApp, validation en deux étapes, mot de passe, arnaque code"
 ---
