@@ -29,6 +29,7 @@ button{cursor:pointer}
 .marque svg{width:clamp(46px,7vw,72px);flex:none}
 .marque b{display:block;font-weight:900;font-stretch:75%;font-size:clamp(2.7rem,8vw,4.9rem);line-height:.82;letter-spacing:-.02em}
 .date{color:var(--gris);font-size:.95rem;margin-bottom:10px;text-align:right}
+.slogan{color:var(--gris);font-size:1rem;margin:6px 0 0}
 .date::first-letter{text-transform:uppercase}
 .recherche{display:flex;border:2px solid var(--encre);width:300px}
 .recherche input{flex:1;min-width:0;border:0;padding:9px 12px;background:none;font-size:16px}

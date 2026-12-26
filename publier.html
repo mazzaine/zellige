@@ -3,11 +3,11 @@ title: "Publier un article"
 permalink: /publier/
 pleine: true
 sitemap: false
-description: "Page de la rédaction pour préparer un nouvel article."
+description: "Page réservée pour préparer un nouvel article."
 ---
 <div class="large"><div class="publier" id="contenu">
 <h1 class="titre">Publier un article</h1>
-<p>Remplis les cases, puis clique sur le bouton. Seul le propriétaire du journal peut publier : GitHub demande son compte.</p>
+<p>Remplis les cases, puis clique sur le bouton. Seul le propriétaire du blog peut publier : GitHub demande son compte.</p>
 <form class="contact" id="fp">
 <label>Titre<input id="p-titre" required maxlength="90"></label>
 <label>Rubrique<select id="p-rub">{% for r in site.data.rubriques %}<option>{{ r.nom }}</option>{% endfor %}</select></label>

@@ -21,7 +21,7 @@
 {% if page.image_alt %}<meta property="og:image:alt" content="{{ page.image_alt | escape }}">{% endif %}
 <meta name="twitter:card" content="summary_large_image">
 {% if site.google_validation != "" %}<meta name="google-site-verification" content="{{ site.google_validation }}">{% endif %}
-{% if page.rubrique %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":{{ page.title | jsonify }},"description":{{ desc | jsonify }},"image":[{{ img | jsonify }}],"datePublished":"{{ page.date | date_to_xmlschema }}","articleSection":{{ page.rubrique | jsonify }},"inLanguage":"fr","mainEntityOfPage":{{ page.url | absolute_url | jsonify }},"author":{"@type":"Organization","name":{{ site.title | jsonify }}},"publisher":{"@type":"Organization","name":{{ site.title | jsonify }}}}</script>
+{% if page.rubrique %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ page.title | jsonify }},"description":{{ desc | jsonify }},"image":[{{ img | jsonify }}],"datePublished":"{{ page.date | date_to_xmlschema }}","articleSection":{{ page.rubrique | jsonify }},"inLanguage":"fr","mainEntityOfPage":{{ page.url | absolute_url | jsonify }},"author":{"@type":"Organization","name":{{ site.title | jsonify }}},"publisher":{"@type":"Organization","name":{{ site.title | jsonify }}}}</script>
 <script type="application/ld+json">{% include rubrique.html nom=page.rubrique %}{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":{{ "/" | absolute_url | jsonify }}},{"@type":"ListItem","position":2,"name":{{ page.rubrique | jsonify }},"item":{{ rub.id | prepend: "/" | append: "/" | absolute_url | jsonify }}},{"@type":"ListItem","position":3,"name":{{ page.title | jsonify }}}]}</script>
 {% elsif page.url == "/" %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":{{ site.title | jsonify }},"url":{{ "/" | absolute_url | jsonify }},"inLanguage":"fr"}</script>{% endif %}
 {% if site.adsense_client != "" %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsense_client }}" crossorigin="anonymous"></script>{% endif %}
@@ -37,11 +37,11 @@
 <a class="saut" href="#contenu">Aller au contenu</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="etoile" viewBox="0 0 100 100"><path fill="currentColor" d="M50 5 63.2 18.2H81.8V36.8L95 50 81.8 63.2V81.8H63.2L50 95 36.8 81.8H18.2V63.2L5 50 18.2 36.8V18.2H36.8Z"/></symbol>
-<pattern id="frise" width="224" height="16" patternUnits="userSpaceOnUse">{% for r in site.data.rubriques %}<g transform="translate({{ forloop.index0 | times: 32 }} 0)"><path d="M0 0H32V16H0Z" fill="{{ r.couleur }}"/><path d="M16 1 23 8 16 15 9 8Z" fill="{% cycle '#fff','#f2b01e' %}"/><path d="M0 1 7 8 0 15ZM32 1 25 8 32 15Z" fill="#11182b"/></g>{% endfor %}</pattern>
+<pattern id="frise" width="{{ site.data.rubriques.size | times: 32 }}" height="16" patternUnits="userSpaceOnUse">{% for r in site.data.rubriques %}<g transform="translate({{ forloop.index0 | times: 32 }} 0)"><path d="M0 0H32V16H0Z" fill="{{ r.couleur }}"/><path d="M16 1 23 8 16 15 9 8Z" fill="{% cycle '#fff','#f2b01e' %}"/><path d="M0 1 7 8 0 15ZM32 1 25 8 32 15Z" fill="#11182b"/></g>{% endfor %}</pattern>
 </defs></svg>
 <header>
   <div class="large tete">
-    <a class="marque" href="{{ '/' | relative_url }}" aria-label="{{ site.title | escape }}, retour à l'accueil"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile" color="#3336c4"/><circle cx="50" cy="50" r="17" fill="#f2b01e"/></svg><b>{{ site.title }}</b></a>
+    <div class="nom"><a class="marque" href="{{ '/' | relative_url }}" aria-label="{{ site.title | escape }}, retour à l'accueil"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile" color="#3336c4"/><circle cx="50" cy="50" r="17" fill="#f2b01e"/></svg><b>{{ site.title }}</b></a><p class="slogan">{{ site.slogan }}</p></div>
     <div>
       <p class="date" id="date"></p>
       <form class="recherche" action="{{ '/recherche/' | relative_url }}" role="search">
@@ -64,7 +64,7 @@
 {% if page.url == "/" or page.pleine %}{{ content }}{% else %}
 <div class="large"><div class="deux"><div id="contenu">{{ content }}</div>{% include lateral.html %}</div></div>{% endif %}
 <section class="lettre" id="newsletter"><div class="large">
-<div><h2 class="titre">Reçois {{ site.title }} par e-mail</h2><p>L'essentiel de la semaine. Tu peux te désinscrire quand tu veux.</p></div>
+<div><h2 class="titre">Reçois {{ site.title }} par e-mail</h2><p>Nos nouveaux guides et des idées de voyage au Maroc. Tu peux te désinscrire quand tu veux.</p></div>
 <form data-objet="Newsletter"><label class="cache" for="nl">Ton adresse e-mail</label><input id="nl" name="email" type="email" required placeholder="ton@email.com" autocomplete="email"><button class="bouton">S'inscrire</button><p class="etat" role="status"></p></form>
 </div></section>
 </main>

@@ -1,13 +1,13 @@
 # ============================================================
-#  RÉGLAGES DE TON JOURNAL
+#  RÉGLAGES DE TON BLOG
 #  Change seulement le texte entre guillemets.
 # ============================================================
 
-# Nom du journal : il change partout sur le site
+# Nom du blog : il change partout sur le site
 title: "Zellige"
-slogan: "foot, business et actualité du Maroc"
-description: "Le journal en ligne marocain en français : foot, business, news, politique, santé, technologie et divertissement, expliqués simplement."
-mots_cles: "journal marocain, actualité Maroc, foot Maroc, Lions de l'Atlas, business Maroc, politique Maroc, santé, technologie, divertissement"
+slogan: "Le Maroc à découvrir, ville par ville"
+description: "Blog indépendant de voyage et de patrimoine : guides de villes, lieux à visiter, histoire et saveurs du Maroc, expliqués simplement."
+mots_cles: "voyage Maroc, visiter le Maroc, patrimoine marocain, guides de villes Maroc, lieux à visiter Maroc, cuisine marocaine"
 
 # Ton e-mail (page Contact) et ton lien formspree.io (messages et newsletter)
 email_contact: "TON_EMAIL"
@@ -42,6 +42,7 @@ permalink: /article/:title/
 plugins:
   - jekyll-sitemap
   - jekyll-feed
+  - jekyll-redirect-from
 defaults:
   - scope: {path: "", type: "posts"}
     values: {layout: "article"}

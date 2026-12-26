@@ -10,7 +10,7 @@ POUR CORRIGER UN ARTICLE
 À SAVOIR
 - L'article le plus récent passe en premier sur l'accueil.
 - Pour garder un article en grand sur l'accueil, ajoute sous le titre :  une: true
-- Pour le montrer dans « Le choix de la rédaction », ajoute :  choix: true
+- Pour le montrer dans « Nos guides à lire », ajoute :  choix: true
 
 OÙ CHANGER LE RESTE
 - Nom, e-mail, publicité, AdSense : _config.yml

@@ -1,7 +1,5 @@
-- {nom: "Foot", id: "foot", couleur: "#0a7a48"}
-- {nom: "Business", id: "business", couleur: "#8c5a00"}
-- {nom: "News", id: "news", couleur: "#c4311f"}
-- {nom: "Politique", id: "politique", couleur: "#3336c4"}
-- {nom: "Santé", id: "sante", couleur: "#0b7680"}
-- {nom: "Technologie", id: "technologie", couleur: "#6d32a8"}
-- {nom: "Divertissement", id: "divertissement", couleur: "#bd1f68"}
+- {nom: "Guides de villes", id: "guides-de-villes", couleur: "#3336c4"}
+- {nom: "Patrimoine et histoire", id: "patrimoine-et-histoire", couleur: "#8c5a00"}
+- {nom: "Lieux à visiter", id: "lieux-a-visiter", couleur: "#0a7a48"}
+- {nom: "Saveurs du Maroc", id: "saveurs-du-maroc", couleur: "#c4311f"}
+- {nom: "Conseils pratiques", id: "conseils-pratiques", couleur: "#0b7680"}

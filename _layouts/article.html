@@ -8,7 +8,7 @@ layout: defaut
 <h1>{% include texte.html t=titre %}</h1>
 <p class="chapo">{% include texte.html t=resume %}</p>
 {% assign mots = content | strip_html | number_of_words %}{% assign minutes = mots | divided_by: 200.0 | round | at_least: 1 %}
-<p class="meta">Par la rédaction, le {% include date.html d=page.date %}. Lecture : {{ minutes }} min.</p>
+<p class="meta">Par {{ site.title }}, le {% include date.html d=page.date %}. Lecture : {{ minutes }} min.</p>
 {% include partage.html %}
 {% include image.html a=page vite=true %}
 <div class="prose">
