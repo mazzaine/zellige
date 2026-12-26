@@ -1,17 +1,24 @@
 ---
 layout: defaut
+image: "https://images.unsplash.com/photo-1564507004663-b6dfb3c824d5"
+image_alt: "Cour aux murs bleus avec des plantes en pot, à Chefchaouen"
+credit: "Kyriacos Georgiou / Unsplash"
+credit_lien: "https://unsplash.com/photos/CMmgfHQiYsc"
 ---
-<h1 class="cache">{{ site.title }} : {{ site.slogan }}</h1>
-{% assign vedettes = site.posts | where: "une", true %}{% assign v = vedettes | first | default: site.posts.first %}
-{% assign pris = v.url | append: "|" %}{% assign rubs = v.rubrique | append: "|" %}{% assign nb = 0 %}
-{% if v %}<section class="large une" aria-label="À découvrir en premier">
-{% include carte.html a=v principal=true %}
-<div class="cote">{% for a in site.posts %}{% if nb < 4 %}{% unless rubs contains a.rubrique or a.url == v.url %}{% assign nb = nb | plus: 1 %}{% assign pris = pris | append: a.url | append: "|" %}{% assign rubs = rubs | append: a.rubrique | append: "|" %}{% include carte.html a=a court=true %}{% endunless %}{% endif %}{% endfor %}</div>
-</section>{% endif %}
+<section class="large accueil">
+<div><h1>Découvre le Maroc autrement</h1>
+<p>Guides de villes, lieux à visiter, histoire et patrimoine, et les plats à goûter sur place. Zellige t'aide à préparer tes voyages au Maroc, simplement et sans te perdre.</p>
+<div class="actions"><a class="bouton" href="{{ '/recherche/' | relative_url }}">Explorer les guides</a>{% if site.youtube contains "://" %}<a class="bouton clair" href="{{ site.youtube | escape }}" target="_blank" rel="noopener">Voir notre chaîne YouTube</a>{% endif %}</div></div>
+{% include image.html a=page vite=true %}
+</section>
+<div class="large">{% include pub.html t="haut" %}</div>
 <div class="large"><div class="deux"><div id="contenu">
 <div class="tete-liste"><h2 class="titre">Les derniers articles</h2>{% include filtres.html actif="" %}</div>
-<div class="grille">{% assign n = 0 %}{% for a in site.posts %}{% if n < 18 %}{% unless pris contains a.url %}{% assign n = n | plus: 1 %}{% include carte.html a=a %}{% assign reste = n | modulo: 6 %}{% if reste == 0 %}{% include pub.html t="articles" %}{% endif %}{% endunless %}{% endif %}{% endfor %}</div>
+<div class="grille">{% for a in site.posts limit:9 %}{% include carte.html a=a %}{% if forloop.index == 6 %}{% include pub.html t="articles" %}{% endif %}{% endfor %}</div>
 <a class="bouton tous" href="{{ '/recherche/' | relative_url }}">Voir tous les articles</a>
 </div>{% include lateral.html %}</div></div>
+<section class="presentation"><div class="large"><h2 class="titre">À propos de Zellige</h2>
+<div><p>Zellige est un blog indépendant sur le voyage et le patrimoine marocain. Tu y trouves des guides clairs, des découvertes et des conseils pratiques, avec les sources des dates et des chiffres.</p>
+<a href="{{ '/a-propos/' | relative_url }}">En savoir plus sur Zellige</a></div></div></section>
 <section class="videos"><div class="large"><h2 class="titre">Vidéos</h2>{% include videos.html %}</div></section>
 <section class="plans"><div class="large"><h2 class="titre">Bons plans</h2>{% include plans.html %}</div></section>

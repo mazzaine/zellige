@@ -60,7 +60,7 @@
 <li><a href="{{ '/bons-plans/' | relative_url }}"{% if page.url == "/bons-plans/" %} aria-current="page"{% endif %}>Bons plans</a></li>
 </ul></nav>
 <main>
-<div class="large">{% include pub.html t="haut" %}</div>
+{% unless page.url == "/" %}<div class="large">{% include pub.html t="haut" %}</div>{% endunless %}
 {% if page.url == "/" or page.pleine %}{{ content }}{% else %}
 <div class="large"><div class="deux"><div id="contenu">{{ content }}</div>{% include lateral.html %}</div></div>{% endif %}
 <section class="lettre" id="newsletter"><div class="large">
