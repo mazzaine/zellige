@@ -3,6 +3,7 @@ title: "Vendre en ligne au Maroc : cinq étapes pour bien démarrer"
 rubrique: "Business"
 image: "images/colis.png"
 resume: "Pas besoin d'un gros budget pour tester une idée. Il faut surtout avancer dans le bon ordre."
+mots_cles: "vendre en ligne Maroc, e-commerce Maroc, paiement à la livraison, boutique WhatsApp"
 ---
 Ouvrir une boutique en ligne paraît simple. Pourtant, beaucoup de vendeurs s'arrêtent vite, souvent parce qu'ils ont acheté trop de stock avant de trouver leurs clients.
 
@@ -24,4 +25,4 @@ Il rassure les clients, mais il entraîne des colis refusés. Un simple appel de
 
 ## 5. Se mettre en règle
 
-Dès que les ventes deviennent régulières, déclare ton activité. Indique aussi clairement tes prix, tes délais et tes conditions de retour. La confiance est ton meilleur argument de vente.
+Dès que les ventes deviennent régulières, déclare ton activité, par exemple avec [le statut d'auto-entrepreneur]({{ '/article/auto-entrepreneur-au-maroc-le-statut-explique-aux-debutants/' | relative_url }}). Indique aussi clairement tes prix, tes délais et tes conditions de retour. La confiance est ton meilleur argument de vente.

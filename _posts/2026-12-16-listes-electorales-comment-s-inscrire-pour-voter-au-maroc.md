@@ -3,6 +3,7 @@ title: "Listes électorales : comment s'inscrire pour voter au Maroc"
 rubrique: "Politique"
 image: "images/vote.png"
 resume: "Avoir une carte nationale ne suffit pas pour voter. Il faut aussi être inscrit sur les listes électorales. Mode d'emploi."
+mots_cles: "listes électorales Maroc, s'inscrire pour voter, inscription électorale, carte nationale"
 ---
 Beaucoup de jeunes découvrent trop tard qu'ils ne peuvent pas voter, simplement parce qu'ils ne sont pas inscrits. La démarche est pourtant gratuite et rapide.
 
@@ -22,3 +23,5 @@ Même si tu as déjà voté, contrôle ton inscription avant chaque élection, s
 ## Le jour du vote
 
 Présente-toi au bureau indiqué avec ta carte nationale. Le vote est personnel et secret : personne ne peut te demander de montrer ton choix, ni te payer pour voter.
+
+Pour savoir ce que font les élus : [comment fonctionne le Parlement marocain]({{ '/article/comment-fonctionne-le-parlement-marocain/' | relative_url }}).

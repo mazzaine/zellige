@@ -3,6 +3,7 @@ title: "Séisme : les bons gestes à connaître avant, pendant et après"
 rubrique: "News"
 image: "images/seisme.png"
 resume: "Le séisme d'Al Haouz a rappelé que le risque existe au Maroc. Quelques réflexes simples peuvent sauver des vies."
+mots_cles: "séisme Maroc, tremblement de terre, Al Haouz, gestes séisme, numéros d'urgence Maroc"
 ---
 Le 8 septembre 2023, un séisme de magnitude 6,8 a frappé la région d'Al Haouz et fait près de 3 000 morts. On ne peut pas prévoir un tremblement de terre, mais on peut s'y préparer.
 

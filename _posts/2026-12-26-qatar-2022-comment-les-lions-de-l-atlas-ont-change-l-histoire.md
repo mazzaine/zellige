@@ -3,6 +3,7 @@ title: "Qatar 2022 : comment les Lions de l'Atlas ont changé l'histoire"
 rubrique: "Foot"
 image: "images/ballon.png"
 resume: "Premier pays africain et arabe en demi-finale d'une Coupe du monde, le Maroc a signé un parcours que personne n'avait vu venir. Retour match par match."
+mots_cles: "Qatar 2022, Maroc demi-finale, Lions de l'Atlas, Walid Regragui, Bounou, Hakimi panenka"
 ---
 Avant le tournoi, peu d'observateurs voyaient le Maroc sortir d'un groupe avec la Croatie, la Belgique et le Canada. Le sélectionneur, Walid Regragui, avait été nommé moins de trois mois plus tôt. La suite est entrée dans les livres.
 
@@ -23,3 +24,5 @@ La France met fin au rêve en demi-finale, 2-0. Le Maroc s'incline ensuite 2-1 c
 ## Ce qu'il en reste
 
 Ce parcours a montré qu'une équipe africaine pouvait viser le titre, et pas seulement l'exploit d'un soir. Il a aussi donné envie à toute une génération d'enfants de pousser la porte d'un club de quartier.
+
+La suite de l'histoire : [le parcours du Maroc au Mondial 2026]({{ '/article/mondial-2026-parcours-du-maroc-quart-de-finale/' | relative_url }}).

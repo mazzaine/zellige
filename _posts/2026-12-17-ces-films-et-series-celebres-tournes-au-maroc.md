@@ -3,6 +3,7 @@ title: "Ces films et séries célèbres tournés au Maroc"
 rubrique: "Divertissement"
 image: "images/cinema.png"
 resume: "De Gladiator à Game of Thrones, le Maroc a prêté ses paysages à de grandes productions. Tu les as peut-être vus sans le savoir."
+mots_cles: "films tournés au Maroc, Ouarzazate, Aït Ben Haddou, Game of Thrones Maroc, Gladiator"
 ---
 Lumière, désert, montagnes, villes anciennes : le Maroc attire les tournages depuis longtemps. Ouarzazate et ses studios sont devenus une adresse connue dans le monde entier.
 

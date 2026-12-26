@@ -3,6 +3,7 @@ title: "Choisir un smartphone pas cher sans se tromper"
 rubrique: "Technologie"
 image: "images/telephone.png"
 resume: "Mémoire, batterie, mises à jour : ce qui compte vraiment, et ce qui sert surtout à faire joli sur l'affiche."
+mots_cles: "smartphone pas cher Maroc, choisir un téléphone, téléphone reconditionné, vérifier IMEI"
 choix: true
 ---
 Un bon téléphone n'est pas forcément un téléphone cher. Le piège est de regarder les gros chiffres mis en avant par la publicité au lieu de penser à son usage.
@@ -25,3 +26,5 @@ Un ancien modèle haut de gamme reconditionné peut être une bonne affaire. Exi
 ## Avant de payer
 
 Compare au moins trois vendeurs, garde la facture et teste l'appareil devant le vendeur : écran, micro, caméra, réseau et charge.
+
+Une fois ton téléphone choisi, [protège tes comptes en dix minutes]({{ '/article/comptes-pirates-protege-toi-en-dix-minutes/' | relative_url }}).

@@ -28,6 +28,6 @@ Le 9 juillet, la France met fin à l'aventure. Kylian Mbappé et Ousmane Dembél
 
 ## Et maintenant ?
 
-Le prochain Mondial, en 2030, sera organisé par le Maroc, l'Espagne et le Portugal. Les Lions sont déjà qualifiés, car leur pays accueille la compétition. Cette fois, ils joueront à la maison.
+[Le prochain Mondial, en 2030]({{ '/article/mondial-2030-au-maroc-l-essentiel-a-savoir/' | relative_url }}), sera organisé par le Maroc, l'Espagne et le Portugal. Les Lions sont déjà qualifiés, car leur pays accueille la compétition. Cette fois, ils joueront à la maison.
 
 *Sources : Wikipédia (équipe du Maroc à la Coupe du monde 2026).*

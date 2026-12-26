@@ -37,7 +37,7 @@ Parfois oui. Mais compare le prix avec celui d'autres magasins : le coût peut �
 
 ## Quand un crédit a du sens
 
-Un crédit peut aider pour un achat utile qui dure longtemps, comme un outil de travail. Pour une envie du moment, mettre de l'argent de côté pendant quelques mois coûte moins cher.
+Un crédit peut aider pour un achat utile qui dure longtemps, comme un outil de travail. Pour une envie du moment, mettre de l'argent de côté pendant quelques mois coûte moins cher. [La méthode 50/30/20]({{ '/article/budget-la-methode-50-30-20-avec-un-salaire-de-6-000-dirhams/' | relative_url }}) peut t'aider.
 
 Additionne aussi toutes tes mensualités. Si elles prennent une grande part de ton salaire, évite d'en ajouter une nouvelle.
 

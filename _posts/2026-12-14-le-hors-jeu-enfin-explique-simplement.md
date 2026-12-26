@@ -3,6 +3,7 @@ title: "Le hors-jeu enfin expliqué simplement"
 rubrique: "Foot"
 image: "images/horsjeu.png"
 resume: "C'est la règle qui crée le plus de disputes au café. En cinq minutes, tu sauras l'expliquer à tout le monde."
+mots_cles: "hors-jeu, règle du hors-jeu, hors-jeu expliqué, règles du football"
 ---
 Le hors-jeu existe pour une raison simple : empêcher un attaquant d'attendre le ballon tout seul devant le but. Sans cette règle, le football deviendrait une suite de longs ballons.
 

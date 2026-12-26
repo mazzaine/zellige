@@ -24,10 +24,10 @@ document.querySelectorAll(".lecteur").forEach(function(a){
 });
 
 /* Partage */
-if ($("copier")) $("copier").onclick = function(){
+document.querySelectorAll(".copier").forEach(function(b){ b.onclick = function(){
   var ok = function(){ bulle("Lien copié"); }, non = function(){ bulle("Copie le lien dans la barre d'adresse"); };
-  navigator.clipboard ? navigator.clipboard.writeText(location.href).then(ok,non) : non();
-};
+  navigator.clipboard ? navigator.clipboard.writeText(document.querySelector("link[rel=canonical]").href).then(ok,non) : non();
+}; });
 
 /* Recherche */
 var zone = $("recherche");

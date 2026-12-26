@@ -33,6 +33,8 @@ Le gouvernement a été nommé le 16 octobre. Il compte 32 membres, dont sept fe
 - Elle veille à l'application des lois.
 - Elle répond aux questions des parlementaires sur la politique générale.
 
+Pour aller plus loin, lis [comment fonctionne le Parlement]({{ '/article/comment-fonctionne-le-parlement-marocain/' | relative_url }}).
+
 Pour juger un gouvernement, le plus simple est de comparer ses promesses avec ses résultats. Le Parlement est là pour poser ces questions, et les citoyens aussi.
 
 *Sources : Wikipédia (gouvernement El Mansouri, élections législatives de 2026).*

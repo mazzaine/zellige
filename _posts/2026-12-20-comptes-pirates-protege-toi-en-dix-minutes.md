@@ -3,6 +3,7 @@ title: "Comptes piratés : protège-toi en dix minutes"
 rubrique: "Technologie"
 image: "images/cadenas.png"
 resume: "Facebook, Instagram, WhatsApp, e-mail : trois réglages bloquent la plupart des attaques. Fais-les aujourd'hui."
+mots_cles: "compte piraté, sécurité WhatsApp, validation en deux étapes, mot de passe, arnaque code"
 ---
 La plupart des piratages ne demandent aucun talent. Le voleur devine un mot de passe trop simple, ou convainc la victime de donner un code. On peut donc s'en protéger facilement.
 

@@ -9,14 +9,14 @@ layout: defaut
 <p class="chapo">{% include texte.html t=resume %}</p>
 {% assign mots = content | strip_html | number_of_words %}{% assign minutes = mots | divided_by: 200.0 | round | at_least: 1 %}
 <p class="meta">Par la rédaction, le {% include date.html d=page.date %}. Lecture : {{ minutes }} min.</p>
+{% include partage.html %}
 {% include image.html a=page vite=true %}
 <div class="prose">
 {% assign parts = content | split: "</p>" %}{% capture pub %}{% include pub.html t="articles" %}{% endcapture %}
 {% capture corps %}{% for x in parts %}{{ x }}{% unless forloop.last %}</p>{% endunless %}{% if forloop.index == 3 and parts.size > 4 %}{{ pub }}{% endif %}{% endfor %}{% endcapture %}
 {% include texte.html t=corps %}
 </div>
-{% assign adr = page.url | absolute_url | url_encode %}
-<div class="partage"><strong>Partager</strong><a target="_blank" rel="noopener" href="https://wa.me/?text={{ page.title | url_encode | replace: '+', '%20' }}%20{{ adr }}">WhatsApp</a><a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u={{ adr }}">Facebook</a><a target="_blank" rel="noopener" href="https://t.me/share/url?url={{ adr }}&amp;text={{ page.title | url_encode | replace: '+', '%20' }}">Telegram</a><button type="button" id="copier">Copier le lien</button></div>
+{% include partage.html %}
 {% assign choisi = nil %}{% for p in site.data["bons-plans"] %}{% if p.lien contains "://" %}{% assign choisi = p %}{% endif %}{% endfor %}{% if choisi %}{% include plan.html p=choisi %}{% endif %}
 </article>
 <section class="aussi"><h2 class="titre">À lire aussi</h2><div class="grille">

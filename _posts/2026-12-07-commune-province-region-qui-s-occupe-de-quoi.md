@@ -3,6 +3,7 @@ title: "Commune, province, région : qui s'occupe de quoi ?"
 rubrique: "Politique"
 image: "images/villes.png"
 resume: "Une route abîmée, un acte de naissance, un projet d'autoroute : à chaque problème son interlocuteur."
+mots_cles: "commune Maroc, province, région Maroc, collectivités territoriales, Chikaya, réclamation"
 choix: true
 ---
 Quand quelque chose ne va pas dans le quartier, on accuse souvent « l'État » ou « la commune » sans savoir. Le Maroc compte trois niveaux de collectivités territoriales, avec des rôles différents.

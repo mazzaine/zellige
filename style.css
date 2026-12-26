@@ -117,6 +117,7 @@ aside h2{font-size:1.3rem;font-weight:800;font-stretch:85%;margin-bottom:6px}
 .prose a{color:var(--bleu)}
 .prose .pub{margin-block:28px;font-family:var(--titre);line-height:1.5}
 .partage{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-block:26px;padding-block:18px;border-block:1px solid var(--trait)}
+.meta + .partage{border:0;padding:0;margin-block:14px 18px}
 .partage a,.partage button{border:1.5px solid var(--encre);background:none;padding:8px 14px;font-weight:600;text-decoration:none}
 .partage a:hover,.partage button:hover{background:var(--encre);color:#fff}
 .aussi{margin-top:44px}

@@ -3,6 +3,7 @@ title: "Marcher 30 minutes par jour : ce que ton corps y gagne"
 rubrique: "Santé"
 image: "images/marche.png"
 resume: "Pas de salle, pas d'abonnement, pas de matériel. La marche rapide est l'une des activités les plus accessibles."
+mots_cles: "marche 30 minutes par jour, bienfaits de la marche, marche rapide, activité physique, santé du cœur"
 ---
 L'OMS recommande aux adultes au moins 150 minutes d'activité modérée par semaine. Trente minutes de marche rapide, cinq jours par semaine, suffisent pour atteindre cet objectif.
 

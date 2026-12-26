@@ -3,6 +3,7 @@ title: "Week-end sans dépenser : cinq idées près de chez toi"
 rubrique: "Divertissement"
 image: "images/weekend.png"
 resume: "Pas besoin d'un gros budget pour passer deux belles journées. Voici des idées simples, seul, en couple ou en famille."
+mots_cles: "sortie gratuite Maroc, week-end pas cher, idées week-end, activités famille Maroc"
 ---
 On croit souvent qu'un bon week-end coûte cher. En réalité, on se souvient surtout des moments partagés, et beaucoup sont gratuits.
 
@@ -29,3 +30,5 @@ Chacun propose un film, on vote, on éteint les téléphones. Un drap blanc et u
 ## Le petit plus
 
 Décide du programme dès le jeudi soir. Sans plan, le week-end finit souvent sur le canapé, un écran à la main.
+
+Pour la soirée film, voici [des films et séries tournés au Maroc]({{ '/article/ces-films-et-series-celebres-tournes-au-maroc/' | relative_url }}).

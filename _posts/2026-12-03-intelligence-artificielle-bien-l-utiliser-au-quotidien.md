@@ -3,6 +3,7 @@ title: "Intelligence artificielle : bien l'utiliser au quotidien"
 rubrique: "Technologie"
 image: "images/ia.png"
 resume: "Écrire une lettre, réviser un cours, traduire un texte : ces outils rendent service, à condition de connaître leurs limites."
+mots_cles: "intelligence artificielle, assistant IA, bien utiliser l'IA, IA pour étudier, limites de l'IA"
 ---
 Les assistants d'intelligence artificielle répondent à une question en quelques secondes. Ils ne « savent » pourtant pas comme un humain : ils construisent une réponse probable à partir de très nombreux textes.
 

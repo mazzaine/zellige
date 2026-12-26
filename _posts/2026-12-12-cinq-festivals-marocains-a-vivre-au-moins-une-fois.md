@@ -3,6 +3,7 @@ title: "Cinq festivals marocains à vivre au moins une fois"
 rubrique: "Divertissement"
 image: "images/festival.png"
 resume: "Musique gnaoua, cinéma, roses ou chants sacrés : il y a un festival pour chaque goût, presque toute l'année."
+mots_cles: "festivals Maroc, Mawazine, Gnaoua Essaouira, festival de Fès, fête des roses Kelaat M'Gouna"
 choix: true
 ---
 Les festivals sont une belle façon de découvrir une ville. Certains concerts sont gratuits et l'ambiance se vit autant dans la rue que devant la scène.

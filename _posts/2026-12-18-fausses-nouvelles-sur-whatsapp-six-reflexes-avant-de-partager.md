@@ -3,6 +3,7 @@ title: "Fausses nouvelles sur WhatsApp : six réflexes avant de partager"
 rubrique: "News"
 image: "images/loupe.png"
 resume: "Une vidéo choquante, un message « à transférer d'urgence » : prends une minute pour vérifier. Voici comment faire."
+mots_cles: "fausses nouvelles, fake news WhatsApp, vérifier une information, vérifier une image"
 choix: true
 ---
 Les fausses informations circulent vite parce qu'elles jouent sur la peur ou la colère. Elles arrivent souvent par des personnes de confiance, qui les ont elles-mêmes reçues sans vérifier.

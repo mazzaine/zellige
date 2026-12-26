@@ -3,6 +3,7 @@ title: "Budget : la méthode 50/30/20 avec un salaire de 6 000 dirhams"
 rubrique: "Business"
 image: "images/budget.png"
 resume: "Une règle facile à retenir pour savoir où part ton argent et commencer à épargner, même un peu."
+mots_cles: "méthode 50/30/20, budget 6000 dirhams, épargner Maroc, gérer son argent"
 choix: true
 ---
 Beaucoup de gens savent ce qu'ils gagnent, mais pas ce qu'ils dépensent. La méthode 50/30/20 aide à y voir clair. Elle partage le revenu du mois en trois parts.
@@ -26,3 +27,5 @@ C'est fréquent dans les grandes villes. Dans ce cas, adapte les parts : 70 % po
 ## Le premier objectif
 
 Vise d'abord un mois de dépenses en réserve. Ce coussin évite d'emprunter quand la voiture tombe en panne ou quand un soin imprévu arrive. Ensuite seulement, pense à des projets plus grands.
+
+Avant d'acheter à crédit, lis aussi [comment calculer le vrai prix]({{ '/article/payer-en-plusieurs-fois-vrai-prix-credit/' | relative_url }}).
