@@ -1,0 +1,3 @@
+{%- assign img = include.a.image | default: "images/defaut.png" -%}
+{%- unless img contains "://" -%}{%- assign img = img | relative_url -%}{%- endunless -%}
+<div class="vignette" style="--c:{{ rub.couleur }}"><img src="{{ img }}" alt="" width="1280" height="800"{% if include.vite %} fetchpriority="high"{% else %} loading="lazy"{% endif %}></div>

@@ -1,0 +1,31 @@
+# TES LIENS D'AFFILIATION : remplace TON_LIEN_AFFILIATION par ton lien.
+
+- boutique: "Amazon"
+  produit: "Écouteurs sans fil"
+  texte: "Pratiques pour les matchs dans le train et les appels en marchant."
+  lien: "TON_LIEN_AFFILIATION"
+
+- boutique: "Jumia"
+  produit: "Ballon de foot taille 5"
+  texte: "La taille officielle, pour le stade comme pour le terrain du quartier."
+  lien: "TON_LIEN_AFFILIATION"
+
+- boutique: "AliExpress"
+  produit: "Support de téléphone"
+  texte: "Pour filmer, cuisiner avec une recette ou suivre un cours en ligne."
+  lien: "TON_LIEN_AFFILIATION"
+
+- boutique: "Amazon"
+  produit: "Batterie externe"
+  texte: "De quoi recharger ton téléphone pendant un long trajet."
+  lien: "TON_LIEN_AFFILIATION"
+
+- boutique: "Jumia"
+  produit: "Chaussures de marche"
+  texte: "Pour tenir l'objectif des 30 minutes par jour sans mal aux pieds."
+  lien: "TON_LIEN_AFFILIATION"
+
+- boutique: "AliExpress"
+  produit: "Lampe de lecture"
+  texte: "Une lumière douce pour lire le soir sans écran."
+  lien: "TON_LIEN_AFFILIATION"

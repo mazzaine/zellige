@@ -1,0 +1,10 @@
+---
+title: "Tous les articles"
+permalink: /recherche/
+sitemap: false
+---
+<div id="recherche" data-index="{{ '/recherche.json' | relative_url }}">
+<div class="tete-liste"><h1 class="titre" id="resultats">Tous les articles</h1><div class="filtres" id="filtres" role="group" aria-label="Filtrer par rubrique"><button type="button" data-r="" aria-pressed="true">Tout</button>{% for r in site.data.rubriques %}<button type="button" data-r="{{ r.id }}" style="--c:{{ r.couleur }}" aria-pressed="false">{{ r.nom }}</button>{% endfor %}</div></div>
+<div class="grille" id="grille">{% for a in site.posts %}{% include carte.html a=a %}{% endfor %}</div>
+<p class="vide" id="vide" hidden>Aucun article trouvé. Essaie un autre mot ou choisis « Tout ».</p>
+</div>

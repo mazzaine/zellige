@@ -1,0 +1,8 @@
+---
+layout: defaut
+---
+<div class="tete-liste"><h1 class="titre">{{ page.title }}</h1>{% include filtres.html actif=page.rub %}</div>
+<div class="grille">
+{% assign nb = 0 %}{% for a in site.posts %}{% include rubrique.html nom=a.rubrique %}{% if rub.id == page.rub %}{% assign nb = nb | plus: 1 %}{% include carte.html a=a %}{% assign reste = nb | modulo: 6 %}{% if reste == 0 or nb == 3 %}{% include pub.html t="articles" %}{% endif %}{% endif %}{% endfor %}
+</div>
+{% if nb == 0 %}<p class="vide">Aucun article dans cette rubrique pour l'instant.</p>{% endif %}

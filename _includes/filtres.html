@@ -1,0 +1,1 @@
+<nav class="filtres" aria-label="Filtrer par rubrique"><a href="{{ '/' | relative_url }}"{% if include.actif == "" %} aria-current="true"{% endif %}>Tout</a>{% for r in site.data.rubriques %}<a style="--c:{{ r.couleur }}" href="{{ r.id | prepend: '/' | append: '/' | relative_url }}"{% if include.actif == r.id %} aria-current="true"{% endif %}>{{ r.nom }}</a>{% endfor %}</nav>

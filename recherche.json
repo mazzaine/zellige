@@ -1,0 +1,5 @@
+---
+layout: null
+sitemap: false
+---
+[{% for a in site.posts %}{% include rubrique.html nom=a.rubrique %}{"r":{{ rub.id | jsonify }},"t":{{ a.title | append: " " | append: a.resume | append: " " | append: a.rubrique | append: " " | append: a.content | strip_html | normalize_whitespace | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]

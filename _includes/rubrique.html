@@ -1,0 +1,3 @@
+{%- assign rub = site.data.rubriques[2] -%}
+{%- assign cherche = include.nom | slugify -%}
+{%- for r in site.data.rubriques -%}{%- assign s = r.nom | slugify -%}{%- if s == cherche or r.id == cherche -%}{%- assign rub = r -%}{%- endif -%}{%- endfor -%}

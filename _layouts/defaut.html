@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% assign desc = page.resume | default: page.description | default: site.description %}
+{% capture t %}{% if page.url == "/" %}{{ site.title }} : {{ site.slogan }}{% else %}{{ page.title }} | {{ site.title }}{% endif %}{% endcapture %}
+{% assign img = page.image | default: "images/defaut.png" %}{% unless img contains "://" %}{% assign img = img | absolute_url %}{% endunless %}
+<title>{{ t | escape }}</title>
+<meta name="description" content="{{ desc | escape }}">
+<meta name="keywords" content="{% if page.rubrique %}{{ page.rubrique }}, {% endif %}{{ site.mots_cles | escape }}">
+<meta name="robots" content="{% if page.sitemap == false %}noindex, follow{% else %}index, follow, max-image-preview:large{% endif %}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:type" content="{% if page.rubrique %}article{% else %}website{% endif %}">
+<meta property="og:locale" content="fr_MA">
+<meta property="og:site_name" content="{{ site.title | escape }}">
+<meta property="og:title" content="{{ page.title | default: t | escape }}">
+<meta property="og:description" content="{{ desc | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ img }}">
+<meta name="twitter:card" content="summary_large_image">
+{% if site.google_validation != "" %}<meta name="google-site-verification" content="{{ site.google_validation }}">{% endif %}
+{% if page.rubrique %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":{{ page.title | jsonify }},"description":{{ desc | jsonify }},"image":[{{ img | jsonify }}],"datePublished":"{{ page.date | date_to_xmlschema }}","articleSection":{{ page.rubrique | jsonify }},"inLanguage":"fr","mainEntityOfPage":{{ page.url | absolute_url | jsonify }},"author":{"@type":"Organization","name":{{ site.title | jsonify }}},"publisher":{"@type":"Organization","name":{{ site.title | jsonify }}}}</script>
+{% elsif page.url == "/" %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":{{ site.title | jsonify }},"url":{{ "/" | absolute_url | jsonify }},"inLanguage":"fr"}</script>{% endif %}
+{% if site.adsense_client != "" %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsense_client }}" crossorigin="anonymous"></script>{% endif %}
+<link rel="icon" href="{{ '/images/icone.svg' | relative_url }}">
+<link rel="alternate" type="application/atom+xml" href="{{ '/feed.xml' | relative_url }}" title="{{ site.title | escape }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..900&family=Source+Serif+4:opsz,wght@8..60,400..700&display=swap">
+<link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+</head>
+<body data-formulaire="{{ site.formulaire | escape }}" data-email="{{ site.email_contact | escape }}" data-nom="{{ site.title | escape }}">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="etoile" viewBox="0 0 100 100"><path fill="currentColor" d="M50 5 63.2 18.2H81.8V36.8L95 50 81.8 63.2V81.8H63.2L50 95 36.8 81.8H18.2V63.2L5 50 18.2 36.8V18.2H36.8Z"/></symbol>
+<pattern id="frise" width="224" height="16" patternUnits="userSpaceOnUse">{% for r in site.data.rubriques %}<g transform="translate({{ forloop.index0 | times: 32 }} 0)"><path d="M0 0H32V16H0Z" fill="{{ r.couleur }}"/><path d="M16 1 23 8 16 15 9 8Z" fill="{% cycle '#fff','#f2b01e' %}"/><path d="M0 1 7 8 0 15ZM32 1 25 8 32 15Z" fill="#11182b"/></g>{% endfor %}</pattern>
+</defs></svg>
+<header>
+  <div class="large tete">
+    <a class="marque" href="{{ '/' | relative_url }}" aria-label="{{ site.title | escape }}, retour à l'accueil"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile" color="#3336c4"/><circle cx="50" cy="50" r="17" fill="#f2b01e"/></svg><b>{{ site.title }}</b></a>
+    <div>
+      <p class="date" id="date"></p>
+      <form class="recherche" action="{{ '/recherche/' | relative_url }}" role="search">
+        <label class="cache" for="mot">Chercher un article</label>
+        <input id="mot" name="q" type="search" placeholder="Chercher un article" autocomplete="off" enterkeyhint="search">
+        <button aria-label="Chercher"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5.5 5.5"/></svg></button>
+      </form>
+    </div>
+  </div>
+  <svg class="frise" aria-hidden="true"><rect width="100%" height="16" fill="url(#frise)"/></svg>
+</header>
+<nav class="menu" aria-label="Rubriques"><ul class="large" id="menu">
+<li><a href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>Accueil</a></li>
+{% for r in site.data.rubriques %}<li><a href="{{ r.id | prepend: '/' | append: '/' | relative_url }}"{% if page.rub == r.id %} aria-current="page"{% endif %}>{{ r.nom }}</a></li>{% endfor %}
+<li><a href="{{ '/videos/' | relative_url }}"{% if page.url == "/videos/" %} aria-current="page"{% endif %}>Vidéos</a></li>
+<li><a href="{{ '/bons-plans/' | relative_url }}"{% if page.url == "/bons-plans/" %} aria-current="page"{% endif %}>Bons plans</a></li>
+</ul></nav>
+<main>
+<div class="large">{% include pub.html t="haut" %}</div>
+{% if page.url == "/" or page.pleine %}{{ content }}{% else %}
+<div class="large"><div class="deux"><div id="contenu">{{ content }}</div>{% include lateral.html %}</div></div>{% endif %}
+<section class="lettre" id="newsletter"><div class="large">
+<div><h2 class="titre">Reçois {{ site.title }} par e-mail</h2><p>L'essentiel de la semaine. Tu peux te désinscrire quand tu veux.</p></div>
+<form data-objet="Newsletter"><label class="cache" for="nl">Ton adresse e-mail</label><input id="nl" name="email" type="email" required placeholder="ton@email.com" autocomplete="email"><button class="bouton">S'inscrire</button><p class="etat" role="status"></p></form>
+</div></section>
+</main>
+<footer><div class="large">
+<nav aria-label="Informations"><a href="{{ '/a-propos/' | relative_url }}">À propos</a><a href="{{ '/contact/' | relative_url }}">Contact</a><a href="{{ '/confidentialite/' | relative_url }}">Confidentialité</a><a href="{{ '/bons-plans/' | relative_url }}">Bons plans</a><a href="{{ '/videos/' | relative_url }}">Vidéos</a></nav>
+<p>© {{ site.time | date: "%Y" }} {{ site.title }}. Certains liens sont des liens d'affiliation. En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.</p>
+</div></footer>
+<div class="bulle" id="bulle" role="status" hidden></div>
+<script src="{{ '/site.js' | relative_url }}"></script>
+</body>
+</html>

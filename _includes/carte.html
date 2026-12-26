@@ -1,0 +1,9 @@
+{%- include rubrique.html nom=include.a.rubrique -%}
+{%- assign titre = include.a.title | escape -%}{%- assign resume = include.a.resume | escape -%}
+<article class="carte{% if include.principal %} principal{% endif %}">
+{% include image.html a=include.a vite=include.principal %}
+<div class="corps">{% include etiquette.html %}
+<h3><a class="lien" href="{{ include.a.url | relative_url }}">{% include texte.html t=titre %}</a></h3>
+{% unless include.court %}<p class="resume">{% include texte.html t=resume %}</p>{% endunless %}
+<p class="meta">{% include date.html d=include.a.date %}</p></div>
+</article>

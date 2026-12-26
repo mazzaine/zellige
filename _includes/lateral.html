@@ -1,0 +1,8 @@
+<aside aria-label="Barre latérale">
+{% include pub.html t="lateral" %}
+<section><h2>Le choix de la rédaction</h2><ul class="selection">
+{% assign choix = site.posts | where: "choix", true %}{% for a in choix limit:6 %}{% include rubrique.html nom=a.rubrique %}{% assign titre = a.title | escape %}<li>{% include etiquette.html %}<a class="lien" href="{{ a.url | relative_url }}">{% include texte.html t=titre %}</a></li>
+{% endfor %}</ul></section>
+{% assign bp = site.data["bons-plans"] | first %}{% if bp %}<div><h2>Bon plan</h2>{% include plan.html p=bp %}</div>{% endif %}
+<div class="colle">{% include pub.html t="lateral" haute=true %}</div>
+</aside>

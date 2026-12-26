@@ -1,0 +1,44 @@
+# ============================================================
+#  RÉGLAGES DE TON JOURNAL
+#  Change seulement le texte entre guillemets.
+# ============================================================
+
+# Nom du journal : il change partout sur le site
+title: "Zellige"
+slogan: "foot, business et actualité du Maroc"
+description: "Le journal en ligne marocain en français : foot, business, news, politique, santé, technologie et divertissement, expliqués simplement."
+mots_cles: "journal marocain, actualité Maroc, foot Maroc, Lions de l'Atlas, business Maroc, politique Maroc, santé, technologie, divertissement"
+
+# Ton e-mail (page Contact) et ton lien formspree.io (messages et newsletter)
+email_contact: "TON_EMAIL"
+formulaire: "TON_LIEN_FORMSPREE"
+
+# Code de validation Google Search Console (seulement la partie content="...")
+google_validation: ""
+
+# Publicité : true = montrer les cadres PUBLICITÉ, false = les cacher
+montrer_publicites: true
+
+# Google AdSense. Mets adsense_client dès ton inscription,
+# puis les numéros des blocs quand Google a accepté ton site.
+adsense_client: ""      # exemple : "ca-pub-1234567890123456"
+adsense_haut: ""
+adsense_articles: ""
+adsense_lateral: ""
+
+# ============================================================
+#  NE TOUCHE PAS à ce qui suit
+# ============================================================
+lang: fr
+timezone: Africa/Casablanca
+future: true
+permalink: /article/:title/
+plugins:
+  - jekyll-sitemap
+  - jekyll-feed
+defaults:
+  - scope: {path: "", type: "posts"}
+    values: {layout: "article"}
+  - scope: {path: "", type: "pages"}
+    values: {layout: "defaut"}
+exclude: [LISEZ-MOI.txt]

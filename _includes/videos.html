@@ -1,0 +1,3 @@
+<div class="rangee">
+{% for v in site.data.videos %}<div><a class="lecteur" href="{{ v.lien | escape }}" target="_blank" rel="noopener" aria-label="Lire la vidéo : {{ v.titre | escape }}"><svg class="jouer" viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/><path d="M41 32 69 50 41 68Z" fill="#11182b"/></svg></a><h3>{{ v.titre | escape }}</h3></div>
+{% endfor %}</div>

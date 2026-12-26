@@ -1,0 +1,17 @@
+---
+layout: defaut
+---
+<h1 class="cache">{{ site.title }}, le journal en ligne marocain</h1>
+{% assign vedettes = site.posts | where: "une", true %}{% assign v = vedettes | first | default: site.posts.first %}
+{% assign pris = v.url | append: "|" %}{% assign rubs = v.rubrique | append: "|" %}{% assign nb = 0 %}
+{% if v %}<section class="large une" aria-label="À la une">
+{% include carte.html a=v principal=true %}
+<div class="cote">{% for a in site.posts %}{% if nb < 4 %}{% unless rubs contains a.rubrique or a.url == v.url %}{% assign nb = nb | plus: 1 %}{% assign pris = pris | append: a.url | append: "|" %}{% assign rubs = rubs | append: a.rubrique | append: "|" %}{% include carte.html a=a court=true %}{% endunless %}{% endif %}{% endfor %}</div>
+</section>{% endif %}
+<div class="large"><div class="deux"><div id="contenu">
+<div class="tete-liste"><h2 class="titre">Les derniers articles</h2>{% include filtres.html actif="" %}</div>
+<div class="grille">{% assign n = 0 %}{% for a in site.posts %}{% if n < 18 %}{% unless pris contains a.url %}{% assign n = n | plus: 1 %}{% include carte.html a=a %}{% assign reste = n | modulo: 6 %}{% if reste == 0 %}{% include pub.html t="articles" %}{% endif %}{% endunless %}{% endif %}{% endfor %}</div>
+<a class="bouton tous" href="{{ '/recherche/' | relative_url }}">Voir tous les articles</a>
+</div>{% include lateral.html %}</div></div>
+<section class="videos"><div class="large"><h2 class="titre">Vidéos</h2>{% include videos.html %}</div></section>
+<section class="plans"><div class="large"><h2 class="titre">Bons plans</h2>{% include plans.html %}</div></section>

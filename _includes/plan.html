@@ -1,0 +1,4 @@
+<div class="plan"><span class="chez">{{ include.p.boutique }}</span><h3>{{ include.p.produit }}</h3><p>{{ include.p.texte }}</p>
+{% if include.p.lien contains "://" %}<a class="bouton" href="{{ include.p.lien | escape }}" target="_blank" rel="sponsored nofollow noopener">Voir sur {{ include.p.boutique }}</a>
+{% else %}<a class="bouton" href="#" data-a-remplacer>Voir sur {{ include.p.boutique }}</a><code>TON_LIEN_AFFILIATION</code>{% endif %}
+<small>Lien d'affiliation</small></div>

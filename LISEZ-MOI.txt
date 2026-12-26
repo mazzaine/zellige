@@ -1,0 +1,39 @@
+COMMENT AJOUTER UN ARTICLE
+
+1. Sur GitHub, ouvre le dossier _posts.
+2. Clique sur Add file, puis Create new file.
+3. Nom du fichier : la date, puis le titre sans accents ni espaces, puis .md
+   Exemple : 2026-12-31-les-lions-gagnent.md
+4. Colle ce modèle et change les textes :
+
+---
+title: "Le titre de ton article"
+rubrique: "Foot"
+image: "images/ballon.png"
+resume: "Le résumé en une ou deux phrases."
+---
+Un paragraphe.
+
+## Un sous-titre
+
+Un autre paragraphe.
+
+- un point
+- un autre point
+
+5. Clique sur Commit changes. L'article est en ligne quelques minutes après.
+
+À SAVOIR
+- Rubriques : Foot, Business, News, Politique, Santé, Technologie, Divertissement.
+- Dans le titre et le résumé, n'utilise pas le signe " : prends « » à la place.
+- Photo : ajoute-la dans le dossier images, puis écris son nom, par exemple
+  image: "images/ma-photo.jpg"
+- Pour mettre l'article en grand sur l'accueil, ajoute la ligne :  une: true
+  (et retire-la de l'ancien article)
+- Pour le montrer dans « Le choix de la rédaction », ajoute :  choix: true
+
+OÙ CHANGER LE RESTE
+- Nom, e-mail, publicité, AdSense : _config.yml
+- Vidéos : _data/videos.yml
+- Liens d'affiliation : _data/bons-plans.yml
+- Pages : a-propos.md, contact.html, confidentialite.md

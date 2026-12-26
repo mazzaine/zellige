@@ -1,0 +1,24 @@
+---
+layout: defaut
+---
+{%- include rubrique.html nom=page.rubrique -%}
+{%- assign titre = page.title | escape -%}{%- assign resume = page.resume | escape -%}{%- assign moi = rub -%}
+<article class="lecture">
+{% include etiquette.html %}
+<h1>{% include texte.html t=titre %}</h1>
+<p class="chapo">{% include texte.html t=resume %}</p>
+{% assign mots = content | strip_html | number_of_words %}{% assign minutes = mots | divided_by: 200.0 | round | at_least: 1 %}
+<p class="meta">Par la rédaction, le {% include date.html d=page.date %}. Lecture : {{ minutes }} min.</p>
+{% include image.html a=page vite=true %}
+<div class="prose">
+{% assign parts = content | split: "</p>" %}{% capture pub %}{% include pub.html t="articles" %}{% endcapture %}
+{% capture corps %}{% for x in parts %}{{ x }}{% unless forloop.last %}</p>{% endunless %}{% if forloop.index == 3 and parts.size > 4 %}{{ pub }}{% endif %}{% endfor %}{% endcapture %}
+{% include texte.html t=corps %}
+</div>
+{% assign adr = page.url | absolute_url | url_encode %}
+<div class="partage"><strong>Partager</strong><a target="_blank" rel="noopener" href="https://wa.me/?text={{ page.title | url_encode | replace: '+', '%20' }}%20{{ adr }}">WhatsApp</a><a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u={{ adr }}">Facebook</a><button type="button" id="copier">Copier le lien</button></div>
+{% assign plans = site.data["bons-plans"] %}{% if plans.size > 0 %}{% assign n = page.date | date: "%-d" | modulo: plans.size %}{% assign choisi = plans[n] %}{% include plan.html p=choisi %}{% endif %}
+</article>
+<section class="aussi"><h2 class="titre">À lire aussi</h2><div class="grille">
+{% assign nb = 0 %}{% for a in site.posts %}{% if nb < 3 and a.url != page.url and a.rubrique == page.rubrique %}{% assign nb = nb | plus: 1 %}{% include carte.html a=a %}{% endif %}{% endfor %}{% for a in site.posts %}{% if nb < 3 and a.rubrique != page.rubrique %}{% assign nb = nb | plus: 1 %}{% include carte.html a=a %}{% endif %}{% endfor %}
+</div></section>
