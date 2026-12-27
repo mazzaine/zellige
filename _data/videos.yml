@@ -1,12 +1,21 @@
-# TES VIDÉOS YOUTUBE
-# Remplace À REMPLACER par le lien de ta vidéo, et change le titre.
-# Pour ajouter une vidéo, copie deux lignes et colle-les en dessous.
+# TES VIDÉOS
+# Quand une vidéo est publiée sur YouTube, colle son lien entre les guillemets de "lien" :
+# le site montrera alors la version YouTube. Tant que "lien" est vide, il lit le "fichier".
+# Pour ajouter une vidéo YouTube, copie un bloc et garde seulement "titre" et "lien".
 
-- titre: "Vidéo 1"
-  lien: "À REMPLACER"
+- titre: "Découvre le Maroc autrement, ville par ville"
+  lien: ""
+  fichier: "/medias/maroc-ville-par-ville"
+  photos: "Arman Khalili, Kyriacos Georgiou, Abdou Faiz, Massimo Adami, Mayeur Pascal, Linda Gerbec, Louis Hansel / Unsplash"
 
-- titre: "Vidéo 2"
-  lien: "À REMPLACER"
+- titre: "Voyager en train au Maroc : le guide simple"
+  lien: ""
+  fichier: "/medias/maroc-en-train"
+  article: "/article/voyager-en-train-au-maroc/"
+  photos: "Linda Gerbec, Arman Khalili, Hongbin, Jimmy Hassa / Unsplash"
 
-- titre: "Vidéo 3"
-  lien: "À REMPLACER"
+- titre: "Visiter le Maroc avec un petit budget : 5 idées"
+  lien: ""
+  fichier: "/medias/maroc-petit-budget"
+  article: "/article/visiter-maroc-petit-budget/"
+  photos: "Mayeur Pascal, Jimmy Hassa, Louis Hansel, Kyriacos Georgiou, Linda Gerbec, Abdou Faiz, Hongbin / Unsplash"
